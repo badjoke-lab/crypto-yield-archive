@@ -114,6 +114,14 @@ const relatedPlatforms = allPlatforms
     <div><span>Products</span><strong>{products.length}</strong></div>
   </section>
 
+  {platform.slug === 'aave' ? (
+    <section class="registry-group" aria-label="Aave October 2026 research analysis">
+      <header class="registry-group-head"><div><p class="kicker">Incident research</p><h2>October 2026 Binance-linked DeFi lending response</h2></div></header>
+      <p>Read the source-backed analysis of Aave's incident-linked USDT collateral and WETH borrowing, temporary V3/V4 market freezes, and the distinction between precautionary restrictions and proven lender losses.</p>
+      <p><a href="/research/binance-aave-lending-spillover/">Read the Aave lending spillover analysis</a></p>
+    </section>
+  ) : null}
+
   <PlatformMaterialConcerns platform={platform} events={events} outcome={outcome} terms={terms} />
 
   {(lowEvidence.length || sourceReviewEvidence.length) ? (
