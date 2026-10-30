@@ -13,6 +13,7 @@ const staticPaths = [
   '/timeline/',
   '/stats/',
   '/source-quality/',
+  '/research/binance-aave-lending-spillover/',
   '/methodology/',
   '/about/',
   '/corrections/',
