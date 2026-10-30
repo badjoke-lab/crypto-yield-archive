@@ -1,0 +1,88 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+
+const headline = 'Binance Wallet Incident: How the Aave Lending Markets Responded';
+const description = 'Aave linked a 60 million USDT collateral deposit and 19,762 WETH borrowing position to the October 2026 Binance incident, then froze new supplies and borrows across V3 and V4 markets while keeping repayment, withdrawal and liquidation available.';
+const canonicalUrl = 'https://cya.badjoke-lab.com/research/binance-aave-lending-spillover/';
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline,
+  description,
+  url: canonicalUrl,
+  datePublished: '2026-10-30',
+  dateModified: '2026-10-30',
+  inLanguage: 'en',
+  isPartOf: {
+    '@type': 'WebSite',
+    name: 'Crypto Yield Archive',
+    url: 'https://cya.badjoke-lab.com/',
+  },
+  about: ['Aave V3', 'Aave V4', 'Binance', 'USDT', 'WETH', 'DeFi lending', 'emergency market freeze'],
+};
+---
+<BaseLayout title={`${headline} | Crypto Yield Archive`} description={description}>
+  <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+  <nav class="record-breadcrumb" aria-label="Breadcrumb">
+    <a href="/">Registry</a><span>/</span><a href="/platform/aave/">Aave</a><span>/</span><span>Incident analysis</span>
+  </nav>
+  <header class="registry-page-head">
+    <div>
+      <p class="kicker">Research · Incident analysis · October 30, 2026</p>
+      <h1>Binance Wallet Incident: How the Aave Lending Markets Responded</h1>
+      <p class="lede">A large exchange wallet incident propagated into DeFi lending. Aave identified incident-linked USDT collateral and WETH borrowing and temporarily restricted new positions, but did not report a confirmed loss to its suppliers from the reviewed borrowing position.</p>
+      <p><a href="/platform/aave/">View the reviewed Aave platform record, dated event and primary evidence</a></p>
+    </div>
+  </header>
+
+  <section class="registry-group">
+    <header class="registry-group-head"><div><p class="kicker">01 / On-chain position</p><h2>USDT collateral and WETH borrowing</h2></div></header>
+    <p>According to the October 30 Aave ecosystem risk report, an address linked to the Binance incident deposited <strong>60 million USDT</strong> on Aave V3 Ethereum Core and borrowed <strong>19,762 WETH</strong> in a sequence around 20:58–21:01 UTC on October 29.</p>
+    <p>That mechanism matters because a USDT blacklist is a restriction on particular Tether-issued balances, not an automatic freeze of WETH issued or transferred through another protocol. But the existence of the borrowing does not establish a realized loan default, loss to suppliers, or automatic erasure of the debt.</p>
+    <p>LlamaRisk described the position as overcollateralized at its October 30 review checkpoint. CYA therefore records the borrowing and the risk response, not an invented bad-debt figure or victim recovery outcome.</p>
+  </section>
+
+  <section class="registry-group">
+    <header class="registry-group-head"><div><p class="kicker">02 / Protocol availability</p><h2>What Aave froze—and what it did not</h2></div></header>
+    <div class="table-wrap">
+      <table class="cross-ledger">
+        <thead><tr><th>Area</th><th>Reported action</th><th>Boundary</th></tr></thead>
+        <tbody>
+          <tr><td>Aave V3</td><td>175 reserves across 16 networks frozen</td><td>New supply and borrowing restricted</td></tr>
+          <tr><td>Aave V4</td><td>117 reserves across 4 networks frozen</td><td>New supply and borrowing restricted</td></tr>
+          <tr><td>Existing positions</td><td>Repayments, withdrawals, liquidations remained available</td><td>Not a complete protocol-wide pause</td></tr>
+          <tr><td>Aave Horizon</td><td>Remained open in the reviewed update</td><td>Do not generalize every Aave market as frozen</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>The risk report dates the guardian response to approximately 21:42–23:04 UTC on October 29. The distinction between a reserve freeze and a full pause is material to depositors: liquidity and withdrawal conditions may change, but the same restrictions do not apply to every operation.</p>
+  </section>
+
+  <section class="registry-group">
+    <header class="registry-group-head"><div><p class="kicker">03 / Borrowing costs</p><h2>Frozen new supply can create utilization stress</h2></div></header>
+    <p>The October 30 LlamaRisk follow-up proposed temporary reductions to selected interest-rate slope parameters after market freezes increased utilization and borrowing rates in affected reserves. That is a separate operational consequence from the incident-linked borrowing position itself.</p>
+    <p>A <strong>governance proposal</strong> is not proof that the changes were executed. CYA records the proposal as contemporaneous context and requires separate implementation evidence before stating that any rate parameters were changed on-chain.</p>
+  </section>
+
+  <section class="registry-group">
+    <header class="registry-group-head"><div><p class="kicker">04 / User outcomes</p><h2>Why this is not yet an Aave loss event</h2></div></header>
+    <p>The hack-related USDT/WETH position was reported as overcollateralized at the reviewed checkpoint. Without proven bad debt, unpaid insolvency, inaccessible user funds, or a reimbursement obligation, it would be incorrect to label this as a loss incurred by all Aave depositors.</p>
+    <p>Likewise, the broader Binance affected-assets estimate, Tether/Circle freezes, recovered funds, and debt at Aave are not interchangeable amounts. Adding them together would create a misleading total.</p>
+  </section>
+
+  <section class="registry-group">
+    <header class="registry-group-head"><div><p class="kicker">05 / Registry treatment</p><h2>How Crypto Yield Archive classifies the response</h2></div></header>
+    <p>CYA has added an <strong>emergency governance action</strong> to the existing Aave protocol record, with linked primary evidence. The event's impact is critical and Aave's status is time-bounded as <strong>limited</strong> while the reviewed market restrictions were in place. This is not a permanent platform shutdown, and it does not establish Aave itself was hacked.</p>
+    <p>The next checkpoints are the specific markets and reserves reopened, actual governance parameter executions, whether the incident-linked loan was repaid or liquidated, and any realized protocol deficit. Unverified outcomes remain unknown, not presumed failures.</p>
+    <p><a href="/platform/aave/">Inspect the canonical Aave platform timeline and evidence</a>. For the stablecoin issuer side, see <a href="https://www.stableorgone.com/articles/binance-2026-stablecoin-freezes/">Stable or Gone's USDT/USDC freeze analysis</a>. For the exchange incident, see <a href="https://hei.badjoke-lab.com/exchange/binance/">Historical Exchange Index's Binance record</a>.</p>
+  </section>
+
+  <section class="registry-group">
+    <header class="registry-group-head"><div><p class="kicker">Sources</p><h2>Primary research material</h2></div></header>
+    <ul>
+      <li><a href="https://governance.aave.com/t/binance-hot-wallet-exploit-aaves-response/25954">LlamaRisk / Aave Governance: Binance Hot Wallet Exploit — Aave's Response (October 30, 2026)</a>. Collateral and borrowing, number of frozen reserves, continued permissions, Aave risk interpretation.</li>
+      <li><a href="https://governance.aave.com/t/risk-stewards-temporary-slope2-reductions-on-aave-v3-and-aave-v4-2026-10-30/25955">LlamaRisk / Aave Governance: Temporary Slope2 Reductions (October 30, 2026)</a>. Proposed risk and interest-rate changes; publication alone does not confirm execution.</li>
+      <li><a href="https://www.binance.com/en/support/announcement/detail/c5a8729a97ac486d963784d96c5642d7">Binance: Security Incident Update (October 30, 2026)</a>. Initial exchange-side incident estimate, response and uncertainty around the root cause.</li>
+    </ul>
+  </section>
+</BaseLayout>
