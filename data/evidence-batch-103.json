@@ -106,5 +106,33 @@
     "reliability": "high",
     "claim_scope": "status",
     "notes": "Official Aave Labs announcement confirming continued multi-chain expansion and active supply/borrow markets in 2026."
+  },
+  {
+    "id": "cya_src_b103_0009",
+    "platform_id": "cya_plat_000138",
+    "event_id": "cya_ev_090008",
+    "source_type": "official_statement",
+    "title": "Binance Hot Wallet Exploit: Aave's Response",
+    "url": "https://governance.aave.com/t/binance-hot-wallet-exploit-aaves-response/25954",
+    "publisher": "LlamaRisk / Aave Governance",
+    "published_at": "2026-10-30",
+    "accessed_at": "2026-10-30",
+    "reliability": "high",
+    "claim_scope": "event",
+    "notes": "Aave risk team first-party operational account identifying 60M USDT collateral, 19,762 WETH debt, 175 V3 and 117 V4 frozen reserves, remaining available functions, open Horizon market and preliminary collateralization assessment."
+  },
+  {
+    "id": "cya_src_b103_0010",
+    "platform_id": "cya_plat_000138",
+    "event_id": "cya_ev_090008",
+    "source_type": "official_statement",
+    "title": "Risk Stewards: Temporary Slope2 Reductions on Aave V3 and Aave V4 / 2026.10.30",
+    "url": "https://governance.aave.com/t/risk-stewards-temporary-slope2-reductions-on-aave-v3-and-aave-v4-2026-10-30/25955",
+    "publisher": "LlamaRisk / Aave Governance",
+    "published_at": "2026-10-30",
+    "accessed_at": "2026-10-30",
+    "reliability": "high",
+    "claim_scope": "event",
+    "notes": "Proposes temporary borrow-interest slope changes due to utilization stress from freezes; proposal is not evidence of execution. Confirms multi-reserve response."
   }
 ]
