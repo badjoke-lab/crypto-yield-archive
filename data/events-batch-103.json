@@ -6,7 +6,9 @@
     "event_date": "2022-11-22",
     "title": "Aave V2 CRV liquidation leaves approximately USD 1.7 million bad debt",
     "description": "A large CRV short position on Aave V2 Ethereum was liquidated after CRV price rebounded. The collateral position was fully liquidated, with approximately USD 63 million USDC liquidated and roughly USD 1.7 million of residual CRV-denominated protocol bad debt. The DAO later approved a treasury-funded repayment path that cleared the remaining excess debt.",
-    "networks": ["Ethereum"],
+    "networks": [
+      "Ethereum"
+    ],
     "bad_debt_usd": 1700000,
     "impact_level": "high",
     "event_status_effect": "limited",
@@ -21,11 +23,48 @@
     "event_date": "2023-11-04",
     "title": "Aave pauses and freezes affected V2 and V3 markets after reported vulnerability",
     "description": "Following a vulnerability reported through Aave's security process, the Aave Guardian paused Aave V2 Ethereum and froze or paused affected assets across several V3 deployments as a precaution. Governance and service providers introduced fixes and a liquidation grace mechanism, then progressively unpaused affected markets. By 2023-11-16 all Aave V2 and V3 pools were reported operating normally again.",
-    "networks": ["Ethereum", "Polygon", "Arbitrum", "Optimism", "Avalanche"],
+    "networks": [
+      "Ethereum",
+      "Polygon",
+      "Arbitrum",
+      "Optimism",
+      "Avalanche"
+    ],
     "impact_level": "high",
     "event_status_effect": "limited",
     "source_count": 3,
     "confidence": "high",
     "notes": "This event records precautionary availability restrictions and restoration. It does not infer a protocol-wide exploit loss or permanent shutdown."
+  },
+  {
+    "id": "cya_ev_090008",
+    "platform_id": "cya_plat_000138",
+    "event_type": "emergency_governance_action",
+    "event_date": "2026-10-29",
+    "title": "Aave guardians freeze V3 and V4 supply and borrowing after Binance wallet incident",
+    "description": "LlamaRisk reported that a wallet in the Binance exploiter cluster supplied 60 million USDT and borrowed 19,762 WETH on Aave V3 Ethereum Core between 20:58 and 21:01 UTC. Aave guardians then froze new supply and borrow positions for 175 Aave V3 reserves on 16 networks and 117 Aave V4 reserves on four networks between 21:42 and 23:04 UTC. Repayment, withdrawal and liquidation remained enabled. The position was over-collateralized as of the 01:00 UTC October 30 risk report, and Aave reported no risk to suppliers from that position. Horizon remained open.",
+    "networks": [
+      "Ethereum",
+      "Arbitrum",
+      "Avalanche",
+      "Base",
+      "BNB Chain",
+      "Celo",
+      "Gnosis",
+      "Ink",
+      "Linea",
+      "Mantle",
+      "MegaETH",
+      "Monad",
+      "Optimism",
+      "Plasma",
+      "Polygon",
+      "X Layer"
+    ],
+    "impact_level": "critical",
+    "event_status_effect": "limited",
+    "source_count": 2,
+    "confidence": "high",
+    "notes": "Aave's statement explicitly says no market was fully paused. Reserve freeze blocks new supplies/borrows while withdrawals, repayments and liquidations continue. WETH was borrowed against USDT; no confirmed Aave bad debt or customer loss. A later interest-rate Slope2 reduction was proposed, not yet verified executed."
   }
 ]
