@@ -40,6 +40,7 @@ const failureCounts = countBy(allPlatforms, 'failure_reason');
 const outcomeCounts = countBy(allOutcomes, 'outcome_status');
 const recoveryTypeCounts = countBy(allOutcomes, 'recovery_type');
 const termsCounts = countBy(allTermsRisk, 'terms_status');
+const productTypeCounts = countBy(allProducts, 'product_type');
 const evidenceReliabilityCounts = countBy(allEvidence, 'reliability');
 const eventTypeCounts = countBy(allEvents, 'event_type');
 const sourceTypeCounts = countBy(allEvidence, 'source_type');
@@ -47,6 +48,10 @@ const confidenceCounts = countBy(allPlatforms, 'confidence');
 
 const endedPlatforms = allPlatforms.filter((platform) => platform.end_date);
 const failureYearCounts = countYears(endedPlatforms.map((platform) => platform.end_date));
+const launchYearCounts = countYears(allPlatforms.map((platform) => platform.launch_date));
+const launchYearTotal = launchYearCounts.reduce((sum, [, count]) => sum + count, 0);
+const eventYearCounts = countYears(allEvents.map((event) => event.event_date));
+const eventYearTotal = eventYearCounts.reduce((sum, [, count]) => sum + count, 0);
 const repaymentOutcomes = allOutcomes.filter((outcome) => outcome.first_repayment_date);
 const repaymentYearCounts = countYears(repaymentOutcomes.map((outcome) => outcome.first_repayment_date));
 
@@ -76,22 +81,25 @@ const sections: { title: string; rows: CountRow[]; total: number; note: string }
   { title: 'Customer outcome', rows: outcomeCounts, total: allOutcomes.length, note: 'Outcome records across repayment, claims, and active comparator cases.' },
   { title: 'Recovery type', rows: recoveryTypeCounts, total: allOutcomes.length, note: 'Recorded form of customer recovery or distribution; unknown remains explicit.' },
   { title: 'Terms risk', rows: termsCounts, total: allTermsRisk.length, note: 'How deposited assets and contractual treatment are currently classified.' },
+  { title: 'Product type', rows: productTypeCounts, total: allProducts.length, note: 'Product categories across recorded product profiles.' },
   { title: 'Evidence reliability', rows: evidenceReliabilityCounts, total: allEvidence.length, note: 'Source-strength labels assigned to evidence records.' },
   { title: 'Event type', rows: eventTypeCounts, total: allEvents.length, note: 'Recorded historical event categories.' },
   { title: 'Source type', rows: sourceTypeCounts, total: allEvidence.length, note: 'Distribution of official, regulatory, court, archive, and reporting sources.' },
 ];
 
 const timelineSections: { title: string; rows: CountRow[]; total: number; note: string }[] = [
+  { title: 'Platform launch year', rows: launchYearCounts, total: launchYearTotal, note: `Recorded launch dates by year. ${allPlatforms.length - launchYearTotal} of ${allPlatforms.length} platforms have no recorded launch date and are excluded.` },
   { title: 'Platform end year', rows: failureYearCounts, total: endedPlatforms.length, note: 'Canonical platform end dates by year. Platforms without an end date are excluded.' },
+  { title: 'Event year', rows: eventYearCounts, total: eventYearTotal, note: `All recorded events by canonical event year. ${allEvents.length - eventYearTotal} of ${allEvents.length} events have no recorded date and are excluded.` },
   { title: 'First repayment year', rows: repaymentYearCounts, total: repaymentOutcomes.length, note: 'First recorded customer repayment or distribution dates by year. Outcomes without a recorded first repayment date are excluded.' },
 ];
 ---
-<BaseLayout title="Stats | Crypto Yield Archive" description="Registry statistics for Crypto Yield Archive records.">
+<BaseLayout title="Stats | Crypto Yield Archive" description="Registry statistics for Crypto Yield Archive: platform status, launches, failures and events by year, customer outcomes, product profiles, and evidence coverage, computed from canonical registry records.">
   <header class="analytics-head">
     <div>
       <p class="kicker">Registry analysis</p>
       <h1>Stats</h1>
-      <p class="lede">A measured view of registry scale, failure and recovery timelines, evidence coverage, and classification quality. Counts are generated directly from the current canonical JSON.</p>
+      <p class="lede">A measured view of registry scale, failure and recovery timelines, evidence coverage, and classification quality. Counts are generated directly from the current canonical JSON. CYA is a reviewed selection of historically significant cases, not a census of the crypto lending market, so every count on this page describes records held in this registry only.</p>
     </div>
     <dl class="analytics-meta">
       <div><dt>Last verified</dt><dd>{latestVerified}</dd></div>
