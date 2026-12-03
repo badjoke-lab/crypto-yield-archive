@@ -38,7 +38,6 @@ const statusCounts = countBy(allPlatforms, 'status');
 const typeCounts = countBy(allPlatforms, 'type');
 const failureCounts = countBy(allPlatforms, 'failure_reason');
 const outcomeCounts = countBy(allOutcomes, 'outcome_status');
-const recoveryTypeCounts = countBy(allOutcomes, 'recovery_type');
 const termsCounts = countBy(allTermsRisk, 'terms_status');
 const productTypeCounts = countBy(allProducts, 'product_type');
 const evidenceReliabilityCounts = countBy(allEvidence, 'reliability');
@@ -52,8 +51,8 @@ const launchYearCounts = countYears(allPlatforms.map((platform) => platform.laun
 const launchYearTotal = launchYearCounts.reduce((sum, [, count]) => sum + count, 0);
 const eventYearCounts = countYears(allEvents.map((event) => event.event_date));
 const eventYearTotal = eventYearCounts.reduce((sum, [, count]) => sum + count, 0);
-const repaymentOutcomes = allOutcomes.filter((outcome) => outcome.first_repayment_date);
-const repaymentYearCounts = countYears(repaymentOutcomes.map((outcome) => outcome.first_repayment_date));
+const repaymentOutcomes = allOutcomes.filter((outcome) => outcome.repayment_started_at);
+const repaymentYearCounts = countYears(repaymentOutcomes.map((outcome) => outcome.repayment_started_at));
 
 const evidenceCountByPlatform = new Map<string, number>();
 for (const item of allEvidence) evidenceCountByPlatform.set(item.platform_id, (evidenceCountByPlatform.get(item.platform_id) || 0) + 1);
@@ -70,8 +69,7 @@ const knownOriginCount = allPlatforms.filter((platform) => platform.country_or_o
 const highConfidenceCount = allPlatforms.filter((platform) => platform.confidence === 'high').length;
 const evidenceCoveredPlatformIds = new Set(allEvidence.map((item) => item.platform_id));
 const highEvidencePlatformIds = new Set(allEvidence.filter((item) => item.reliability === 'high').map((item) => item.platform_id));
-const recoveryTypeCoveredCount = allOutcomes.filter((outcome) => outcome.recovery_type).length;
-const repaymentDateCoveredCount = allOutcomes.filter((outcome) => outcome.first_repayment_date).length;
+const repaymentDateCoveredCount = allOutcomes.filter((outcome) => outcome.repayment_started_at).length;
 const latestVerified = allPlatforms.map((platform) => platform.last_verified_at).filter(Boolean).sort().at(-1) || '—';
 
 const sections: { title: string; rows: CountRow[]; total: number; note: string }[] = [
@@ -79,7 +77,6 @@ const sections: { title: string; rows: CountRow[]; total: number; note: string }
   { title: 'Platform type', rows: typeCounts, total: allPlatforms.length, note: 'Service category used by the current entity model.' },
   { title: 'Failure reason', rows: failureCounts, total: allPlatforms.length, note: 'Primary historical driver, including unknown values.' },
   { title: 'Customer outcome', rows: outcomeCounts, total: allOutcomes.length, note: 'Outcome records across repayment, claims, and active comparator cases.' },
-  { title: 'Recovery type', rows: recoveryTypeCounts, total: allOutcomes.length, note: 'Recorded form of customer recovery or distribution; unknown remains explicit.' },
   { title: 'Terms risk', rows: termsCounts, total: allTermsRisk.length, note: 'How deposited assets and contractual treatment are currently classified.' },
   { title: 'Product type', rows: productTypeCounts, total: allProducts.length, note: 'Product categories across recorded product profiles.' },
   { title: 'Evidence reliability', rows: evidenceReliabilityCounts, total: allEvidence.length, note: 'Source-strength labels assigned to evidence records.' },
@@ -134,7 +131,6 @@ const timelineSections: { title: string; rows: CountRow[]; total: number; note: 
         <tr><td data-label="Metric">Evidence coverage</td><td data-label="Value">{pct(evidenceCoveredPlatformIds.size, allPlatforms.length)}%</td><td data-label="Count">{evidenceCoveredPlatformIds.size} / {allPlatforms.length}</td><td data-label="Interpretation">Platforms with at least one reviewed evidence record.</td></tr>
         <tr><td data-label="Metric">High-reliability evidence</td><td data-label="Value">{pct(highEvidencePlatformIds.size, allPlatforms.length)}%</td><td data-label="Count">{highEvidencePlatformIds.size} / {allPlatforms.length}</td><td data-label="Interpretation">Platforms with at least one evidence record marked high reliability.</td></tr>
         <tr><td data-label="Metric">Outcome coverage</td><td data-label="Value">{pct(allOutcomes.length, allPlatforms.length)}%</td><td data-label="Count">{allOutcomes.length} / {allPlatforms.length}</td><td data-label="Interpretation">Platforms with a customer-outcome record.</td></tr>
-        <tr><td data-label="Metric">Recovery type coverage</td><td data-label="Value">{pct(recoveryTypeCoveredCount, allOutcomes.length)}%</td><td data-label="Count">{recoveryTypeCoveredCount} / {allOutcomes.length}</td><td data-label="Interpretation">Outcome records with a recovery type explicitly recorded.</td></tr>
         <tr><td data-label="Metric">First repayment date coverage</td><td data-label="Value">{pct(repaymentDateCoveredCount, allOutcomes.length)}%</td><td data-label="Count">{repaymentDateCoveredCount} / {allOutcomes.length}</td><td data-label="Interpretation">Outcome records with a first repayment or distribution date recorded.</td></tr>
         <tr><td data-label="Metric">Terms coverage</td><td data-label="Value">{pct(allTermsRisk.length, allPlatforms.length)}%</td><td data-label="Count">{allTermsRisk.length} / {allPlatforms.length}</td><td data-label="Interpretation">Platforms with a terms-risk record.</td></tr>
       </tbody>
