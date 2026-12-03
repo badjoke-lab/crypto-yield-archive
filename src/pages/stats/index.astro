@@ -77,6 +77,7 @@ const sections: { title: string; rows: CountRow[]; total: number; note: string }
   { title: 'Platform type', rows: typeCounts, total: allPlatforms.length, note: 'Service category used by the current entity model.' },
   { title: 'Failure reason', rows: failureCounts, total: allPlatforms.length, note: 'Primary historical driver, including unknown values.' },
   { title: 'Customer outcome', rows: outcomeCounts, total: allOutcomes.length, note: 'Outcome records across repayment, claims, and active comparator cases.' },
+  { title: 'Recovery type', rows: [], total: allOutcomes.length, note: 'Not recorded as a categorical field in the canonical outcome records. Recovery is documented per record as a free-text repayment method and an estimated recovery rate, so no type distribution can be computed. The categorical outcome state is shown under Customer outcome.' },
   { title: 'Terms risk', rows: termsCounts, total: allTermsRisk.length, note: 'How deposited assets and contractual treatment are currently classified.' },
   { title: 'Product type', rows: productTypeCounts, total: allProducts.length, note: 'Product categories across recorded product profiles.' },
   { title: 'Evidence reliability', rows: evidenceReliabilityCounts, total: allEvidence.length, note: 'Source-strength labels assigned to evidence records.' },
