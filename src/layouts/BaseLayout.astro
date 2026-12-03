@@ -234,6 +234,7 @@ const structuredData = [websiteJsonLd, ...(currentPath === '/' ? [datasetJsonLd]
             {projectNetwork.map((project) => project.id === 'cya'
               ? <span class="footer-current-project" aria-current="page"><strong>{project.name}</strong><small>Current project</small></span>
               : <a href={project.href}><strong>{project.name}</strong><small>{project.description}</small></a>)}
+            <a href="https://bsky.app/profile/cryptoregnet.bsky.social"><strong>Crypto Registry Network</strong><small>Network updates on Bluesky</small></a>
           </nav></section>
           <section class="footer-group"><h2>Research</h2><nav aria-label="Research links">{researchLinks.map(([href, label]) => <a href={href}>{label}</a>)}</nav></section>
           <section class="footer-group"><h2>Project</h2><nav aria-label="Project links">{projectLinks.map(([href, label]) => <a href={href}>{label}</a>)}</nav></section>
