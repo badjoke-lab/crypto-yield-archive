@@ -1,6 +1,6 @@
 [
   {
-    "id": "cya_ev_090008",
+    "id": "cya_ev_090009",
     "platform_id": "cya_plat_000150",
     "event_type": "other",
     "event_date": "2026-10-19",
@@ -13,10 +13,10 @@
     "event_status_effect": "limited",
     "source_count": 3,
     "confidence": "medium",
-    "notes": "Reviewed from contemporaneous reports of the operator announcement. The November 14 borrower deadline and November 19, 2026 23:59 UTC final exit deadline have since passed; see cya_ev_090009 for completion."
+    "notes": "Reviewed from contemporaneous reports of the operator announcement. The November 14 borrower deadline and November 19, 2026 23:59 UTC final exit deadline have since passed; see cya_ev_090010 for completion."
   },
   {
-    "id": "cya_ev_090009",
+    "id": "cya_ev_090010",
     "platform_id": "cya_plat_000150",
     "event_type": "operations_ended",
     "event_date": "2026-11-19",
