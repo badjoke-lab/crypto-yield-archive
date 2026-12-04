@@ -1,0 +1,34 @@
+[
+  {
+    "id": "cya_ev_090009",
+    "platform_id": "cya_plat_000150",
+    "event_type": "other",
+    "event_date": "2026-10-19",
+    "title": "Echo Protocol announces wind-down of lending, strategy and liquid staking",
+    "description": "Echo Protocol announced that core products would cease new deposits, borrowing and staking and began phased exits. Borrower repayment was directed by November 14, 2026, followed by a November 19, 2026 23:59 UTC exit deadline. Residual positions and the aBTC redemption bridge require separate follow-up rather than assuming all services have already terminated.",
+    "networks": [
+      "Aptos"
+    ],
+    "impact_level": "critical",
+    "event_status_effect": "limited",
+    "source_count": 3,
+    "confidence": "medium",
+    "notes": "Reviewed from contemporaneous reports of the operator announcement. The November 14 borrower deadline and November 19, 2026 23:59 UTC final exit deadline have since passed; see cya_ev_090010 for completion."
+  },
+  {
+    "id": "cya_ev_090010",
+    "platform_id": "cya_plat_000150",
+    "event_type": "operations_ended",
+    "event_date": "2026-11-19",
+    "title": "Echo Protocol exit window closes; operations end except aBTC bridge redemption",
+    "description": "The final exit deadline of November 19, 2026 at 23:59 UTC passed, closing repayments, withdrawals, unstaking and pledge releases. Echo Protocol ceased operations after the November 14 borrower deadline; remaining positions proceed to liquidation and settlement (dates to be confirmed), and only the Aptos-to-B² aBTC redemption bridge remains available.",
+    "networks": [
+      "Aptos"
+    ],
+    "impact_level": "critical",
+    "event_status_effect": "operations_ended",
+    "source_count": 2,
+    "confidence": "medium",
+    "notes": "Confirmed by an independent shutdown tracker (checked November 17, updated November 23, 2026) listing the protocol as closed, corroborated by the announced timeline. Liquidation and distribution dates remain to be confirmed."
+  }
+]
