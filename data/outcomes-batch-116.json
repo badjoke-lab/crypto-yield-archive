@@ -1,0 +1,24 @@
+[
+  {
+    "platform_id": "cya_plat_000151",
+    "outcome_status": "unknown",
+    "estimated_recovery_rate": null,
+    "repayment_started_at": null,
+    "repayment_completed_at": null,
+    "repayment_method": null,
+    "claim_process_url": null,
+    "affected_products": [
+      "DefiTuna Lending Vaults",
+      "DefiTuna Leveraged Liquidity",
+      "TUNA Staking"
+    ],
+    "claim_classes": [],
+    "jurisdictions": [
+      "Global"
+    ],
+    "as_of": "2026-12-09",
+    "last_verified_at": "2026-12-09",
+    "notes": "Users were directed to withdraw everything before December 31, 2026 at 15:00 UTC; that deadline had not passed at last verification. The operator stated it used runway funds to make exploit-affected users whole, but no measured user-level recovery amount, remaining-balance total, or post-deadline fallback route has been established, so no recovery rate is asserted.",
+    "confidence": "medium"
+  }
+]

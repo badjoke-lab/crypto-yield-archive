@@ -1,0 +1,18 @@
+[
+  {
+    "id": "cya_ev_090011",
+    "platform_id": "cya_plat_000151",
+    "event_type": "other",
+    "event_date": "2026-12-02",
+    "title": "DefiTuna announces wind-down and December 31 withdrawal deadline",
+    "description": "DefiTuna announced that it will wind down and directed users to close positions, cancel open limit orders, and withdraw everything before December 31, 2026 at 15:00 UTC. The operator attributed the decision to 2026 exploits that drained its lending vaults and to runway funds spent making affected users whole, which it said left its treasury empty.",
+    "networks": [
+      "Solana"
+    ],
+    "impact_level": "critical",
+    "event_status_effect": "limited",
+    "source_count": 2,
+    "confidence": "high",
+    "notes": "Dated from the operator's shutdown notice (December 2, 2026, 13:00 UTC); some secondary reports date the public announcement December 3. The exit deadline is a future scheduled date at last verification, not a completed closure."
+  }
+]

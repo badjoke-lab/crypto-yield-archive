@@ -1,0 +1,30 @@
+[
+  {
+    "id": "cya_plat_000151",
+    "slug": "defituna",
+    "canonical_name": "DefiTuna",
+    "aliases": [
+      "DeFiTuna"
+    ],
+    "type": "defi_lending",
+    "architecture": "defi",
+    "networks": [
+      "Solana"
+    ],
+    "status": "limited",
+    "failure_reason": "voluntary_shutdown",
+    "launch_date": null,
+    "end_date": null,
+    "country_or_origin": "Solana ecosystem",
+    "summary": "Solana leveraged-liquidity and lending protocol launched in December 2024, first on Orca and later through its own Fusion AMM. On December 2, 2026 it announced a wind-down and directed users to close positions, cancel open limit orders, and withdraw all funds before December 31, 2026 at 15:00 UTC.",
+    "what_happened": "The operator stated that exploits during 2026 drained its lending vaults, that it used runway funds to make affected users whole, and that this left its treasury empty; combined with a tougher DeFi environment, it said it could no longer run the protocol responsibly. The December 31, 2026 exit deadline had not yet passed at last verification, so operations are recorded as limited rather than ended.",
+    "official_url_original": "https://defituna.com/",
+    "official_domain_original": "defituna.com",
+    "official_url_status": "live_verified",
+    "archived_url": "https://web.archive.org/web/*/https://defituna.com/",
+    "confidence": "high",
+    "last_verified_at": "2026-12-09",
+    "uncertainty_notes": "The wind-down, its stated cause, and the December 31, 2026 15:00 UTC exit deadline come from the operator's own shutdown notice. The notice does not state what access or fallback withdrawal route, if any, remains after the deadline, nor the treatment of the TUNA token. Exploit dates, amounts, and user-level repayment completion are not established by the cited notice and are not inferred. Do not mark operations ended before the deadline passes and the post-deadline state is verified.",
+    "notes": "Canonical record covers DefiTuna's lending vaults, leveraged liquidity positions, and TUNA staking yield exposure. Trading and AMM market lifecycle beyond that yield exposure is out of scope."
+  }
+]
