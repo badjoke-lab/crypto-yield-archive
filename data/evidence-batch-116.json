@@ -1,0 +1,44 @@
+[
+  {
+    "id": "cya_src_b116_0001",
+    "platform_id": "cya_plat_000151",
+    "event_id": "cya_ev_090011",
+    "source_type": "official_statement",
+    "title": "DefiTuna Shutdown Notice",
+    "url": "https://defituna.com/announcements/-DefiTuna-Shutdown-Notice-25",
+    "publisher": "DefiTuna",
+    "published_at": "2026-12-02",
+    "accessed_at": "2026-12-09",
+    "reliability": "high",
+    "claim_scope": "event",
+    "notes": "Operator's own notice: wind-down decision, December 31, 2026 15:00 UTC withdrawal deadline, instruction to close positions and cancel open limit orders, December 2024 launch as leveraged liquidity on Orca, later Fusion AMM, integrated lending and TUNA staking revenue share, and the stated cause (2026 exploits drained lending vaults; runway spent making affected users whole; treasury empty). Does not specify post-deadline access or TUNA token treatment."
+  },
+  {
+    "id": "cya_src_b116_0002",
+    "platform_id": "cya_plat_000151",
+    "event_id": "cya_ev_090011",
+    "source_type": "news_article",
+    "title": "DefiTuna shutdown: December 31 withdrawal deadline",
+    "url": "https://defiprime.com/defituna-shutdown-december-withdrawal-deadline",
+    "publisher": "DeFi Prime",
+    "published_at": "2026-12-04",
+    "accessed_at": "2026-12-09",
+    "reliability": "medium",
+    "claim_scope": "event",
+    "notes": "Independent report corroborating the wind-down, the December 31, 2026 15:00 UTC deadline, and the operator's stated cause, while noting that compensation and remaining balances were not independently verified. Dates the announcement December 3, 2026; the operator notice itself is dated December 2."
+  },
+  {
+    "id": "cya_src_b116_0003",
+    "platform_id": "cya_plat_000151",
+    "event_id": null,
+    "source_type": "official_statement",
+    "title": "How to Lend",
+    "url": "https://docs.defituna.com/dive-into-defituna/lend/how-to-lend",
+    "publisher": "DefiTuna",
+    "published_at": null,
+    "accessed_at": "2026-12-09",
+    "reliability": "high",
+    "claim_scope": "entity",
+    "notes": "Operator documentation for the lending product: users deposit tokens into Main or Isolated lending pools, supply is used as leverage by borrowers, supply APY is paid to the lending pool, earnings auto-compound, and positions are withdrawn through My Lendings. Supports the lending-vault product record; it is not evidence that withdrawals currently execute during the wind-down."
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "platform_id": "cya_plat_000151",
+    "product_name": "DefiTuna Lending Vaults",
+    "product_type": "defi_lending_market",
+    "networks": [
+      "Solana"
+    ],
+    "custody_model": "smart-contract-based",
+    "yield_source": "borrower interest paid to lending pools, historically",
+    "status": "limited",
+    "notes": "Lenders supplied tokens to Main or Isolated pools that funded leveraged positions; earnings auto-compounded. The December 2, 2026 wind-down notice directed lenders to withdraw everything before December 31, 2026 at 15:00 UTC."
+  },
+  {
+    "platform_id": "cya_plat_000151",
+    "product_name": "DefiTuna Leveraged Liquidity",
+    "product_type": "structured_yield",
+    "networks": [
+      "Solana"
+    ],
+    "custody_model": "smart-contract-based",
+    "yield_source": "concentrated-liquidity trading fees on leveraged positions, historically",
+    "status": "limited",
+    "notes": "Liquidity providers could borrow from lending vaults to multiply Orca, and later Fusion AMM, concentrated-liquidity positions by up to 5x. The wind-down notice directed users to close positions and cancel open limit orders before December 31, 2026 at 15:00 UTC."
+  },
+  {
+    "platform_id": "cya_plat_000151",
+    "product_name": "TUNA Staking",
+    "product_type": "staking_like_yield",
+    "networks": [
+      "Solana"
+    ],
+    "custody_model": "protocol staking contracts; exact terms not verified",
+    "yield_source": "protocol revenue shared with TUNA stakers, historically",
+    "status": "limited",
+    "notes": "The operator described protocol revenue shared with TUNA stakers. The shutdown notice does not specify the treatment of staked TUNA or the token after the December 31, 2026 exit deadline."
+  }
+]
