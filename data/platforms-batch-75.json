@@ -3,22 +3,26 @@
     "id": "cya_plat_000115",
     "slug": "bitpoint-lending",
     "canonical_name": "BITPOINT 貸して増やす",
-    "aliases": ["BITPOINT Lending", "ビットポイント 貸して増やす", "BITPOINT 暗号資産レンディング"],
+    "aliases": [
+      "BITPOINT Lending",
+      "ビットポイント 貸して増やす",
+      "BITPOINT 暗号資産レンディング"
+    ],
     "type": "cefi_lending",
-    "status": "active",
+    "status": "limited",
     "failure_reason": null,
     "launch_date": "2020-11-26",
     "end_date": null,
     "country_or_origin": "Japan",
-    "summary": "Active crypto-asset lending service launched by BITPOINT on 2020-11-26. Customers lend crypto assets under a consumption-loan contract and receive equivalent crypto plus a contractual lending fee under the published terms.",
-    "what_happened": "BITPOINT announced the launch of its crypto-asset lending service on 2020-11-26. Current first-party materials describe a consumption-loan contract in which customers lend crypto assets to BITPOINT, with lending periods and lending-fee rates fixed per offering. The current service detail states that equivalent crypto and the lending fee are returned on the day after the lending period ends and that mid-term cancellation is unavailable. BITPOINT explicitly states that the service is not a crypto-asset exchange service under the Payment Services Act and that assets lent through the service are not subject to statutory segregated management. The product is also stated not to be a deposit-like product or deposit-insurance covered.",
+    "summary": "Crypto-asset lending service launched by BITPOINT on 2020-11-26, now in announced wind-down with the BITPOINT service itself: SBI VC Trade announced on 2026-11-19 that BITPOINT ends on 2026-12-23 at 13:00 JST as accounts and assets migrate to VCTRADE. Customers lend crypto assets under a consumption-loan contract and receive equivalent crypto plus a contractual lending fee under the published terms.",
+    "what_happened": "BITPOINT announced the launch of its crypto-asset lending service on 2020-11-26. Current first-party materials describe a consumption-loan contract in which customers lend crypto assets to BITPOINT, with lending periods and lending-fee rates fixed per offering. The current service detail states that equivalent crypto and the lending fee are returned on the day after the lending period ends and that mid-term cancellation is unavailable. BITPOINT explicitly states that the service is not a crypto-asset exchange service under the Payment Services Act and that assets lent through the service are not subject to statutory segregated management. The product is also stated not to be a deposit-like product or deposit-insurance covered. On 2026-11-19 SBI VC Trade announced that, as part of integrating the BITPOINT and VCTRADE services, the BITPOINT service ends on 2026-12-23 at 13:00 JST; customer accounts and assets migrate to VCTRADE in stages (voluntary transfers from 2026-11-10, company transfers on 2026-12-06, 2026-12-13 and 2026-12-20), and crypto deposits/withdrawals and yen deposits on BITPOINT ended on 2026-11-30 at 13:00 JST. The statutory public notice under the Payment Services Act records the partial abolition of the BITPOINT crypto-asset exchange business on the same schedule. How outstanding lending positions are treated at migration (completion at final redemption versus transfer) is not asserted beyond the reviewed notices.",
     "official_url_original": "https://www.bitpoint.co.jp/service/lending/",
     "official_domain_original": "bitpoint.co.jp",
     "official_url_status": "live_verified",
     "archived_url": "https://web.archive.org/web/*/https://www.bitpoint.co.jp/service/lending/",
     "confidence": "high",
-    "last_verified_at": "2026-08-17",
-    "uncertainty_notes": "Published launch/current lending rates are issuer product terms, not independently verified realized returns. Current return mechanics do not establish universal historical repayment performance. Exchange-service custody protections must not be generalized to lent balances.",
-    "notes": "Promoted in Phase 10 from duplicate-clear candidate cya_candidate_000133 after candidate-only PR #273 passed the hardened exact-head scanner against the 114-platform canonical corpus."
+    "last_verified_at": "2026-12-10",
+    "uncertainty_notes": "Published launch/current lending rates are issuer product terms, not independently verified realized returns. Current return mechanics do not establish universal historical repayment performance. Exchange-service custody protections must not be generalized to lent balances. The treatment of in-flight lending positions at the VCTRADE migration and any continuation of equivalent lending terms after migration are not established by the reviewed shutdown notices.",
+    "notes": "Promoted in Phase 10 from duplicate-clear candidate cya_candidate_000133 after candidate-only PR #273 passed the hardened exact-head scanner against the 114-platform canonical corpus. Wind-down recorded 2026-12-10 from SBI VC Trade's 2026-11-19 service-end announcement and statutory public notice; end_date remains null until the 2026-12-23 service end is verified."
   }
 ]

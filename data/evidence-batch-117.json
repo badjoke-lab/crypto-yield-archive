@@ -1,0 +1,32 @@
+[
+  {
+    "id": "cya_src_b117_0001",
+    "platform_id": "cya_plat_000115",
+    "event_id": "cya_ev_090012",
+    "source_type": "official_statement",
+    "title": "【重要】BITPOINTサービス終了のお知らせ",
+    "url": "https://www.sbivc.co.jp/newsview/h7slomz0u-q",
+    "publisher": "SBI VC Trade",
+    "published_at": "2026-11-19",
+    "archived_url": "https://web.archive.org/web/*/https://www.sbivc.co.jp/newsview/h7slomz0u-q",
+    "accessed_at": "2026-12-10",
+    "reliability": "high",
+    "claim_scope": "event",
+    "notes": "Operator announcement: BITPOINT service ends 2026-12-23 13:00 JST under the VCTRADE integration; accounts and assets migrate to VCTRADE; voluntary transfers from 2026-11-10; crypto deposits/withdrawals and yen deposits end 2026-11-30 13:00 JST; account-closure applications end at the same time; app and web tool unavailable after the service end."
+  },
+  {
+    "id": "cya_src_b117_0002",
+    "platform_id": "cya_plat_000115",
+    "event_id": "cya_ev_090012",
+    "source_type": "regulatory_notice",
+    "title": "暗号資産交換業の一部廃止に関する公告",
+    "url": "https://www.sbivc.co.jp/assets/docs/SBIVC_OfficialNotice_20261119.pdf",
+    "publisher": "SBI VC Trade",
+    "published_at": "2026-11-19",
+    "archived_url": "https://web.archive.org/web/*/https://www.sbivc.co.jp/assets/docs/SBIVC_OfficialNotice_20261119.pdf",
+    "accessed_at": "2026-12-10",
+    "reliability": "high",
+    "claim_scope": "event",
+    "notes": "Statutory public notice under Article 63-20(3) of the Payment Services Act: partial abolition of the BITPOINT crypto-asset exchange business on 2026-12-23 13:00 JST, staged company transfers on 2026-12-06, 2026-12-13 and 2026-12-20 for customers who do not apply for voluntary transfer, migration of customer money and crypto assets to VCTRADE, and continued proper management after migration."
+  }
+]
