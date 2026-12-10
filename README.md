@@ -111,15 +111,12 @@ data/products*.json
 data/terms-risk*.json
 ```
 
-Current batch files are wired through:
-
-```text
-src/lib/data.ts
-scripts/validate-data.mjs
-scripts/data-quality-report.mjs
-```
-
-When adding a new batch, update all three files so the site, validator, and quality report read the same dataset.
+Batch files are discovered automatically: the site (`src/lib/data.ts`, via
+`import.meta.glob`), the validator (`scripts/validate-data.mjs`), and the
+quality report (`scripts/data-quality-report.mjs`) each load every
+`data/<group>.json` and `data/<group>-batch-*.json` file. Adding a new batch
+therefore only requires adding the batch files themselves; no wiring list
+needs to be updated.
 
 ## Pages
 
