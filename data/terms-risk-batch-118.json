@@ -1,0 +1,9 @@
+[
+  {
+    "platform_id": "cya_plat_000152",
+    "terms_status": "customer_owned",
+    "source_evidence_id": "cya_src_b118_0001",
+    "confidence": "medium",
+    "notes": "The operator notice states Ymax is non-custodial, assets remain the user's and under user control on-chain, and the shutdown does not change ownership. This records the operator's stated custody model; it is not a complete legal analysis of vault, counterparty or smart-contract risk in deployed positions."
+  }
+]

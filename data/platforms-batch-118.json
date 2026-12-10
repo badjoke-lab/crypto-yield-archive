@@ -1,0 +1,26 @@
+[
+  {
+    "id": "cya_plat_000152",
+    "slug": "ymax",
+    "canonical_name": "Ymax",
+    "aliases": [],
+    "type": "yield_aggregator",
+    "architecture": "defi",
+    "networks": [],
+    "status": "limited",
+    "failure_reason": "voluntary_shutdown",
+    "launch_date": null,
+    "end_date": null,
+    "country_or_origin": "Global",
+    "summary": "Non-custodial automated portfolio platform from the Agoric team that deployed user capital into on-chain yield positions within user-set limits. On December 3, 2026 the team announced it is winding Ymax down: new portfolios and deposits were disabled on December 4, manual withdrawals run until December 17, 2026 at 11:59 pm Pacific Time, and remaining portfolio funds are to be withdrawn automatically and returned to deposit wallets by December 31, 2026.",
+    "what_happened": "The Ymax team stated that the market for automated-agent finance is still early and that it does not see a near-term path to a sustainable business built on Ymax alone, so it discontinued Ymax to focus resources on its Orchestration platform and related technology, which remains with Agoric. The notice states Ymax is non-custodial, assets remain under user control on-chain, and the shutdown does not change asset ownership. The December 17 manual-withdrawal deadline and December 31 automatic-withdrawal completion had not yet passed at last verification, so operations are recorded as limited rather than ended.",
+    "official_url_original": "https://ymax.app/",
+    "official_domain_original": "ymax.app",
+    "official_url_status": "live_verified",
+    "archived_url": "https://web.archive.org/web/*/https://ymax.app/",
+    "confidence": "high",
+    "last_verified_at": "2026-12-11",
+    "uncertainty_notes": "The wind-down decision, stated reason, non-custodial model and December 2026 deadlines come from the operator's own notice dated December 3, 2026 (last updated December 2, 2026 Pacific Time). The notice does not enumerate supported deposit networks or vaults, total deployed capital, or the treatment of funds whose automatic return fails; none of these are inferred. Earned rewards are stated to be sent to the deposit wallet by December 31, 2026. Do not mark operations ended before the December 31, 2026 app and support closure is verified.",
+    "notes": "Canonical record covers Ymax automated yield portfolios only. The Agoric blockchain, the BLD token and the Orchestration platform are separate subjects and are not recorded as shut down."
+  }
+]

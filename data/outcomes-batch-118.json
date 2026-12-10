@@ -1,0 +1,22 @@
+[
+  {
+    "platform_id": "cya_plat_000152",
+    "outcome_status": "unknown",
+    "estimated_recovery_rate": null,
+    "repayment_started_at": null,
+    "repayment_completed_at": null,
+    "repayment_method": null,
+    "claim_process_url": null,
+    "affected_products": [
+      "Ymax Automated Portfolios"
+    ],
+    "claim_classes": [],
+    "jurisdictions": [
+      "Global"
+    ],
+    "as_of": "2026-12-11",
+    "last_verified_at": "2026-12-11",
+    "notes": "This is a non-custodial wind-down, not a failure or repayment process: the operator states assets remain under user control on-chain, manual withdrawal runs until December 17, 2026, and remaining funds plus earned rewards are to be returned automatically to deposit wallets by December 31, 2026. Neither deadline had passed at last verification and no user-level completion amount has been established, so no recovery rate is asserted.",
+    "confidence": "medium"
+  }
+]

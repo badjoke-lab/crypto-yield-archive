@@ -1,0 +1,32 @@
+[
+  {
+    "id": "cya_src_b118_0001",
+    "platform_id": "cya_plat_000152",
+    "event_id": "cya_ev_090013",
+    "source_type": "official_statement",
+    "title": "Ymax is winding down",
+    "url": "https://agoric.com/blog/announcements/ymax-is-winding-down",
+    "publisher": "Agoric (Ymax Team)",
+    "published_at": "2026-12-03",
+    "archived_url": "https://web.archive.org/web/*/https://agoric.com/blog/announcements/ymax-is-winding-down",
+    "accessed_at": "2026-12-11",
+    "reliability": "high",
+    "claim_scope": "event",
+    "notes": "Operator's own wind-down notice: decision and stated reason (no near-term path to a sustainable business built on Ymax alone), non-custodial model with assets remaining under user control on-chain, new portfolios and deposits disabled December 4, 2026, manual withdrawal deadline December 17, 2026 11:59 pm Pacific Time, automatic withdrawal and return to deposit wallets plus earned rewards by December 31, 2026, and app and support closure on December 31, 2026. Page last updated December 2, 2026 Pacific Time. Does not enumerate supported networks, vaults or deployed capital."
+  },
+  {
+    "id": "cya_src_b118_0002",
+    "platform_id": "cya_plat_000152",
+    "event_id": "cya_ev_090013",
+    "source_type": "community_reference",
+    "title": "What happens next to the Agoric chain and BLD",
+    "url": "https://community.agoric.com/t/what-happens-next-to-the-agoric-chain-and-bld/972",
+    "publisher": "Agoric Community Forum",
+    "published_at": "2026-12-03",
+    "archived_url": "https://web.archive.org/web/*/https://community.agoric.com/t/what-happens-next-to-the-agoric-chain-and-bld/972",
+    "accessed_at": "2026-12-11",
+    "reliability": "medium",
+    "claim_scope": "event",
+    "notes": "Community forum post of December 3, 2026 corroborating that Agoric discontinued Ymax and restructured the company, and that the Agoric chain and BLD token are separate matters with no chain halt date set. Secondary corroboration; material dates and terms follow the operator notice."
+  }
+]
