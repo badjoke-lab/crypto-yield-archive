@@ -1,0 +1,12 @@
+[
+  {
+    "platform_id": "cya_plat_000152",
+    "product_name": "Ymax Automated Portfolios",
+    "product_type": "defi_yield_aggregator",
+    "networks": [],
+    "custody_model": "non-custodial; assets remain under user control on-chain",
+    "yield_source": "on-chain vault and portfolio positions deployed within user-set limits, historically",
+    "status": "limited",
+    "notes": "Users deposited capital that Ymax deployed through automated agents operating within limits the user set, including cross-chain positions and vaults. New portfolios and deposits were disabled on December 4, 2026; manual withdrawal runs until December 17, 2026 11:59 pm Pacific Time, with automatic return of remaining funds and earned rewards to deposit wallets planned by December 31, 2026."
+  }
+]

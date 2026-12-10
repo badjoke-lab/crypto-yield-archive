@@ -1,0 +1,16 @@
+[
+  {
+    "id": "cya_ev_090013",
+    "platform_id": "cya_plat_000152",
+    "event_type": "other",
+    "event_date": "2026-12-03",
+    "title": "Ymax announces wind-down with December withdrawal deadlines",
+    "description": "The Ymax team announced on December 3, 2026 that it will wind down Ymax. New portfolios and new deposits were disabled on December 4, 2026; users were directed to withdraw deployed assets manually by 11:59 pm Pacific Time on December 17, 2026 (07:59 UTC on December 18), after which manual withdrawal in the app ends. Remaining portfolio funds are planned to be withdrawn automatically and sent back to the deposit wallet, on the deposit network, by December 31, 2026, together with any earned rewards; the app and support close on December 31, 2026. The team stated Ymax is non-custodial and that it does not see a near-term path to a sustainable business built on Ymax alone.",
+    "networks": [],
+    "impact_level": "critical",
+    "event_status_effect": "limited",
+    "source_count": 2,
+    "confidence": "high",
+    "notes": "Dated from the operator notice of December 3, 2026. The December 17 and December 31, 2026 deadlines are future scheduled dates at last verification, not completed closure."
+  }
+]
