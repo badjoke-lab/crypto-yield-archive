@@ -62,7 +62,7 @@ function recordCard(platform) {
   <section class="home-record-section" aria-labelledby="landmark-title">
     <div class="section-heading"><div><p class="kicker">Landmark cases</p><h2 id="landmark-title">Major lending and Earn failures</h2></div><a href="/failures/">Review failure cases →</a></div>
     <p>Widely reported collapses of crypto lending and Earn platforms, recorded with what customers ultimately received, the terms risk involved, and the evidence behind each record. The archive covers {allPlatforms.length} platforms in total; counts describe this reviewed registry, not a census of the market.</p>
-    <div class="home-record-grid">{landmarkPlatforms.map((platform) => { const card = recordCard(platform); return <a class="home-record-card" href={card.href}><strong>{card.name}</strong><span>{card.meta}</span><p>{card.summary}</p></a>; })}</div>
+    <ul>{landmarkPlatforms.map((platform) => <li><a href={`/platform/${platform.slug}/`}>{platform.canonical_name}</a> · {label(platform.status)}</li>)}</ul>
   </section>
 
   <section class="home-record-section" aria-labelledby="claims-title">
