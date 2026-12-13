@@ -15,6 +15,8 @@ const majorFailures = allPlatforms
   .filter((platform) => platform.failure_reason && platform.failure_reason !== 'unknown')
   .sort((a, b) => String(b.end_date || '').localeCompare(String(a.end_date || '')) || a.canonical_name.localeCompare(b.canonical_name))
   .slice(0, 6);
+const landmarkSlugs = ['celsius','blockfi','voyager-digital','genesis-global-capital','anchor-protocol','vauld','hodlnaut','gemini-earn'];
+const landmarkPlatforms = landmarkSlugs.map((slug) => allPlatforms.find((platform) => platform.slug === slug)).filter(Boolean);
 const outcomeStatuses = Array.from(new Set(allOutcomes.map((outcome) => outcome.outcome_status).filter(Boolean))).sort();
 
 function recordCard(platform) {
@@ -55,6 +57,12 @@ function recordCard(platform) {
   <section class="home-record-section" aria-labelledby="recent-title">
     <div class="section-heading"><div><p class="kicker">Recently reviewed</p><h2 id="recent-title">Latest platform reviews</h2></div><a href="/platforms/?sort=reviewed-desc">Browse all platforms →</a></div>
     <div class="home-record-grid">{recentlyReviewed.map((platform) => { const card = recordCard(platform); return <a class="home-record-card" href={card.href}><strong>{card.name}</strong><span>{card.meta}</span><p>{card.summary}</p></a>; })}</div>
+  </section>
+
+  <section class="home-record-section" aria-labelledby="landmark-title">
+    <div class="section-heading"><div><p class="kicker">Landmark cases</p><h2 id="landmark-title">Major lending and Earn failures</h2></div><a href="/failures/">Review failure cases →</a></div>
+    <p>Widely reported collapses of crypto lending and Earn platforms, recorded with what customers ultimately received, the terms risk involved, and the evidence behind each record. The archive covers {allPlatforms.length} platforms in total; counts describe this reviewed registry, not a census of the market.</p>
+    <ul>{landmarkPlatforms.map((platform) => <li><a href={`/platform/${platform.slug}/`}>{platform.canonical_name}</a> · {label(platform.status)}</li>)}</ul>
   </section>
 
   <section class="home-record-section" aria-labelledby="claims-title">
