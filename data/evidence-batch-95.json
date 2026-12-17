@@ -73,5 +73,50 @@
     "reliability": "medium",
     "claim_scope": "customer_outcome",
     "notes": "Corroborates the distinction between approximately USD 6 million bridged away and larger exploit-linked balances remaining on Cronos. Frozen or stranded balances are not treated as recovered."
+  },
+  {
+    "id": "cya_src_26121801",
+    "platform_id": "cya_plat_000130",
+    "event_id": "cya_ev_26121801",
+    "source_type": "news_article",
+    "title": "Tectonic Winds Down, Sets January Repayment Deadline",
+    "url": "https://www.htx.com/feed/community/22913685",
+    "publisher": "The Defiant (via HTX)",
+    "published_at": "2026-12-10",
+    "archived_url": null,
+    "accessed_at": "2026-12-18",
+    "reliability": "medium",
+    "claim_scope": "event",
+    "notes": "Contemporaneous report of the operator thread: deposits and borrowing remain paused, TONIC rewards no longer accrue, repayment by 11 p.m. ET on January 9, 2027 (04:00 UTC on January 10), third-party repayment against collateral at a discount starting at 5% and rising weekly, most markets able to pay out in full, unlocked TONIC, 167 TONIC claim minimum, and possible partial or unpaid Veno/DeFi/Boost rewards."
+  },
+  {
+    "id": "cya_src_26121802",
+    "platform_id": "cya_plat_000130",
+    "event_id": "cya_ev_26121801",
+    "source_type": "news_article",
+    "title": "Tectonic Finance wind-down: repay by 10 January 2027",
+    "url": "https://www.coindaro.com/tectonic-finance-wind-down-repayment-deadline/",
+    "publisher": "Coindaro",
+    "published_at": "2026-12-10",
+    "archived_url": null,
+    "accessed_at": "2026-12-18",
+    "reliability": "medium",
+    "claim_scope": "event",
+    "notes": "Detailed read of the December 10, 2026 thread on the protocol's X account, including the 04:00 UTC deadline hour and the conflicting 12:00 UTC in some early reports, supplier withdrawals limited by lent-out liquidity, and DefiLlama scale at the announcement (about USD 7.59 million supplied, about USD 51,800 borrowed). The thread gives no reason and does not mention the August attack."
+  },
+  {
+    "id": "cya_src_26121803",
+    "platform_id": "cya_plat_000130",
+    "event_id": "cya_ev_26121801",
+    "source_type": "news_article",
+    "title": "Popular lending platform offers rare discount before shutdown",
+    "url": "https://www.thestreet.com/crypto/markets/popular-lending-platform-offers-rare-discount-before-shutdown",
+    "publisher": "TheStreet",
+    "published_at": "2026-12-10",
+    "archived_url": null,
+    "accessed_at": "2026-12-18",
+    "reliability": "medium",
+    "claim_scope": "event",
+    "notes": "Independent corroboration of the wind-down, the January repayment deadline and the 5% discount ladder, and of the fact that deposits and borrowing suspended on August 30, 2026 never resumed and that Tectonic has not linked the shutdown to the exploit."
   }
 ]

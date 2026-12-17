@@ -3,24 +3,29 @@
     "id": "cya_plat_000130",
     "slug": "tectonic",
     "canonical_name": "Tectonic",
-    "aliases": ["Tectonic Finance", "TectonicFi"],
+    "aliases": [
+      "Tectonic Finance",
+      "TectonicFi"
+    ],
     "type": "defi_lending",
     "architecture": "defi",
-    "networks": ["Cronos"],
+    "networks": [
+      "Cronos"
+    ],
     "status": "limited",
     "failure_reason": "unknown",
     "launch_date": null,
     "end_date": null,
     "country_or_origin": "Global / Cronos",
-    "summary": "Decentralized lending protocol on Cronos. In August 2026 it was affected by a major exploit in which contemporaneous reporting estimated roughly USD 74-75 million in affected or attacker-controlled assets before the Cronos network was halted.",
-    "what_happened": "On 2026-08-30, Tectonic was reported to have suffered an exploit on Cronos. Contemporary reporting described rapid manipulation of TONIC's price followed by borrowing against inflated collateral, but Tectonic had not published a final root-cause determination in the sources reviewed for this record. Roughly USD 6 million was reported bridged to Ethereum before the chain halt, while most remaining exploit-linked assets were stranded or frozen on Cronos. Frozen or stranded assets are not treated as recovered funds.",
+    "summary": "Decentralized lending protocol on Cronos. In August 2026 it was affected by a major exploit in which contemporaneous reporting estimated roughly USD 74-75 million in affected or attacker-controlled assets before the Cronos network was halted. New deposits and borrowing never resumed, and on December 10, 2026 Tectonic announced a wind-down: TONIC rewards stopped, staked TONIC was unlocked, and borrowers were asked to repay by January 10, 2027, after which other users may repay open loans in exchange for the collateral at a discount.",
+    "what_happened": "On 2026-08-30, Tectonic was reported to have suffered an exploit on Cronos. Contemporary reporting described rapid manipulation of TONIC's price followed by borrowing against inflated collateral, but Tectonic had not published a final root-cause determination in the sources reviewed for this record. Roughly USD 6 million was reported bridged to Ethereum before the chain halt, while most remaining exploit-linked assets were stranded or frozen on Cronos. Frozen or stranded assets are not treated as recovered funds. Deposits and new borrowing stayed paused after the incident. On December 10, 2026 the team announced a phased wind-down without stating a reason or linking the decision to the exploit: repayment, withdrawal and unstaking remain open, no new TONIC rewards accrue, all staked or locked TONIC can leave without a waiting period, and borrowers have until 04:00 UTC on January 10, 2027 to repay before any other user may repay an open loan and take the collateral at a discount starting at 5% and rising weekly. Most markets could pay suppliers in full at the announcement, but where funds remain lent out, withdrawals open only as borrowers repay, and some reward pools may pay only in part or not at all.",
     "official_url_original": "https://tectonic.finance/",
     "official_domain_original": "tectonic.finance",
     "official_url_status": "live_verified",
     "archived_url": null,
     "confidence": "medium",
-    "last_verified_at": "2026-09-01",
-    "uncertainty_notes": "Final confirmed loss, formal root cause, bad-debt allocation, recovery amount, lender impact and final protocol-remediation outcome were not established in the reviewed sources. The approximately USD 74-75 million figure is retained as a contemporaneous estimate, not a final confirmed loss.",
+    "last_verified_at": "2026-12-18",
+    "uncertainty_notes": "Final confirmed loss, formal root cause, bad-debt allocation, recovery amount and lender impact were not established in the reviewed sources, and the wind-down announcement states no reason and no final withdrawal or claim cutoff. The approximately USD 74-75 million figure is retained as a contemporaneous estimate, not a final confirmed loss. The wind-down was announced in a thread on the protocol's X account; no permanent first-party page outside social media was established, and some early reports gave the repayment hour as 12:00 UTC rather than 04:00 UTC, so the earlier hour from the more detailed reports is used.",
     "notes": "Canonicalized as a bounded current DeFi lending incident. Do not infer that Cronos, Crypto.com or the TONIC token itself was independently compromised beyond what incident evidence establishes."
   }
 ]

@@ -7,12 +7,18 @@
     "repayment_completed_at": null,
     "repayment_method": null,
     "claim_process_url": null,
-    "affected_products": ["Tectonic lending markets"],
-    "claim_classes": ["lenders", "borrowers", "liquidity providers"],
+    "affected_products": [
+      "Tectonic lending markets"
+    ],
+    "claim_classes": [
+      "lenders",
+      "borrowers",
+      "liquidity providers"
+    ],
     "jurisdictions": [],
-    "as_of": "2026-09-01",
-    "last_verified_at": "2026-09-01",
-    "notes": "Final lender/user loss allocation, bad debt, recovery amount and any compensation or recapitalization outcome were not established in the reviewed sources. Assets reported frozen or stranded on Cronos are not counted as recovered merely because they did not leave the chain.",
+    "as_of": "2026-12-18",
+    "last_verified_at": "2026-12-18",
+    "notes": "Final lender/user loss allocation, bad debt and recovery amount were not established in the reviewed sources, and assets reported frozen or stranded on Cronos are not counted as recovered. The December 10, 2026 wind-down is a self-service exit rather than a repayment programme: suppliers withdraw where liquidity allows, borrowers repay by January 10, 2027 or face third-party repayment against their collateral at a rising discount, and some reward pools may pay only in part or not at all. Whether every supplier is made whole depends on borrower repayment and is not yet known.",
     "confidence": "medium"
   }
 ]
