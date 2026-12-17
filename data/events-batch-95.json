@@ -6,11 +6,29 @@
     "event_date": "2026-08-30",
     "title": "Tectonic exploit affects Cronos lending protocol",
     "description": "Tectonic was reported to have suffered a major exploit on Cronos. Contemporary reporting estimated approximately USD 74-75 million in affected or attacker-controlled assets and described TONIC price manipulation followed by borrowing against inflated collateral. Roughly USD 6 million was reported bridged to Ethereum before Cronos validators halted the network; most remaining exploit-linked assets were reported stranded or frozen on Cronos. Final loss, formal root cause and recovery remain unresolved.",
-    "networks": ["Cronos"],
+    "networks": [
+      "Cronos"
+    ],
     "exploit_amount_usd": 75000000,
     "impact_level": "critical",
     "event_status_effect": "limited",
     "source_count": 4,
     "confidence": "medium"
+  },
+  {
+    "id": "cya_ev_26121801",
+    "platform_id": "cya_plat_000130",
+    "event_type": "other",
+    "event_date": "2026-12-10",
+    "title": "Tectonic announces wind-down with January 10, 2027 repayment deadline",
+    "description": "Tectonic announced on December 10, 2026 that it is winding down its Cronos lending markets. New deposits and borrowing, paused since the August 30, 2026 exploit, remain paused and will not resume; repayment, withdrawal and unstaking stay open. No new TONIC rewards accrue, all staked or locked TONIC is unlocked without a waiting period, and earned rewards remain claimable with a 167 TONIC minimum, although Veno pool, DeFi pool and Boost rewards may be paid only in part or not at all because the team will not top up those contracts. Borrowers were asked to repay by 04:00 UTC on January 10, 2027; after that, any other user may repay an open loan and receive the collateral at a discount that starts at 5% and rises weekly until all loans are closed, with leftover collateral still belonging to the borrower. The announcement states no reason and no final withdrawal cutoff.",
+    "networks": [
+      "Cronos"
+    ],
+    "impact_level": "critical",
+    "event_status_effect": "limited",
+    "source_count": 3,
+    "confidence": "medium",
+    "notes": "Dated from the operator thread of December 10, 2026 as reported contemporaneously. The January 10, 2027 deadline is a future scheduled date at last verification, not completed closure, so status stays limited and no end date is asserted. Some early reports gave 12:00 UTC for the deadline hour; the more detailed reports of the thread give 04:00 UTC."
   }
 ]
