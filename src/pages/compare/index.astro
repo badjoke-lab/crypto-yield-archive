@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import PlatformRecordIndex from '../../components/PlatformRecordIndex.astro';
 import '../../styles/compare.css';
 import { allPlatforms, allEvents, allEvidence, allProducts, getOutcome, getTermsRisk, label, year } from '../../lib/data';
 
@@ -38,7 +39,7 @@ const comparisonData = allPlatforms
   })
   .sort((a, b) => a.name.localeCompare(b.name));
 ---
-<BaseLayout title="Compare platforms | Crypto Yield Archive" description="Compare reviewed crypto lending and yield platform records side by side across status, customer outcomes, failure reasons, terms treatment, recovery, evidence, and lifecycle history.">
+<BaseLayout title="Compare platforms | Crypto Yield Archive" description="Compare reviewed crypto lending and yield platform records side by side across status, customer outcomes, failure reasons, terms treatment, recovery, evidence, and lifecycle history. Every recorded platform is also listed by status, so you can start from a record.">
   <article class="compare-page">
     <header class="compare-head">
       <div>
@@ -55,7 +56,7 @@ const comparisonData = allPlatforms
     <section class="compare-picker" aria-labelledby="compare-picker-title">
       <div class="section-heading">
         <div><p class="kicker">Selection</p><h2 id="compare-picker-title">Choose records</h2></div>
-        <p>Selections are stored in the URL so the comparison can be copied and reopened.</p>
+        <p>Selections are stored in the URL so the comparison can be copied and reopened. Not sure what to pick? <a href="#records">Browse every platform by recorded status</a> below and start from a record.</p>
       </div>
 
       <div class="compare-select-grid">
@@ -101,6 +102,7 @@ const comparisonData = allPlatforms
       <p>Different platforms can have different legal entities, products, creditor classes, valuation dates, and repayment mechanics. A displayed recovery description is the canonical wording in CYA and must not be read as a directly comparable investment return.</p>
       <a href="/methodology/">Read methodology →</a>
     </section>
+    <PlatformRecordIndex variant="compare" />
   </article>
 
   <script define:vars={{ comparisonData }}>

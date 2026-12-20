@@ -1,0 +1,148 @@
+---
+import { allPlatforms, allEvents, allEvidence, getOutcome, label } from '../lib/data';
+
+/**
+ * Complete platform index, rendered at build time.
+ *
+ * /stats/ counted records without linking any of them, and /compare/ only
+ * linked a record after a reader had already picked two platforms from a
+ * dropdown, so neither generated page contained a single platform link. Both
+ * pages now carry the same index: every canonical platform, grouped by its
+ * recorded status and alphabetical inside each group. Nothing here is ordered
+ * by evidence depth, event count or recovery, and the counts on each row
+ * describe registry coverage rather than how a platform performed.
+ */
+interface Props {
+  variant: 'stats' | 'compare';
+}
+const { variant } = Astro.props;
+
+const STATUS_ORDER = [
+  'active',
+  'limited',
+  'withdrawals_suspended',
+  'restructuring',
+  'bankrupt',
+  'operations_ended',
+  'inactive',
+  'acquired',
+  'rebranded',
+  'unknown',
+];
+const statusOf = (platform: any) => platform.status || 'unknown';
+const statuses = Array.from(new Set(allPlatforms.map(statusOf))).sort((a, b) => {
+  const left = STATUS_ORDER.indexOf(a);
+  const right = STATUS_ORDER.indexOf(b);
+  return (left === -1 ? STATUS_ORDER.length : left) - (right === -1 ? STATUS_ORDER.length : right) || a.localeCompare(b);
+});
+const groups = statuses.map((status) => ({
+  status,
+  platforms: allPlatforms
+    .filter((platform) => statusOf(platform) === status)
+    .sort((a, b) => a.canonical_name.localeCompare(b.canonical_name)),
+}));
+
+function tally(records: any[]) {
+  const map = new Map<string, number>();
+  for (const record of records) map.set(record.platform_id, (map.get(record.platform_id) || 0) + 1);
+  return map;
+}
+const eventCount = tally(allEvents);
+const evidenceCount = tally(allEvidence);
+
+const withoutLaunch = allPlatforms.filter((platform) => !platform.launch_date).length;
+const withEndDate = allPlatforms.filter((platform) => platform.end_date).length;
+const withoutFailureReason = allPlatforms.filter(
+  (platform) => !platform.failure_reason || platform.failure_reason === 'unknown',
+).length;
+const latestVerified = allPlatforms.map((platform) => platform.last_verified_at).filter(Boolean).sort().at(-1) || '—';
+const years = (platform: any) =>
+  platform.launch_date
+    ? `${String(platform.launch_date).slice(0, 4)}${platform.end_date ? `–${String(platform.end_date).slice(0, 4)}` : ''}`
+    : platform.end_date
+      ? `launch not recorded · ended ${String(platform.end_date).slice(0, 4)}`
+      : 'dates not recorded';
+---
+
+<section class="record-index" id="records" aria-labelledby="records-title">
+  <div class="section-heading">
+    <div>
+      <p class="kicker">{variant === 'stats' ? 'Drill down' : 'Start from a record'}</p>
+      <h2 id="records-title">
+        {variant === 'stats' ? 'The records behind the status counts' : 'Every platform you can compare'}
+      </h2>
+    </div>
+    <p>
+      All {allPlatforms.length} canonical platforms, grouped by recorded status and alphabetical inside each
+      group. {variant === 'compare' ? 'Each row opens the record itself, or starts a comparison with that platform already selected.' : 'The group sizes are the platform-status distribution above, counted from the same records.'}
+    </p>
+  </div>
+  <p>
+    CYA is a reviewed selection of historically significant lending, Earn and yield cases, not a census of the
+    market, so these groups are complete for this registry and incomplete for the world. Records were last
+    reviewed on {latestVerified}. The gaps are part of the picture: {withoutLaunch} of the {allPlatforms.length}
+    {' '}platforms have no recorded launch date, only {withEndDate} carry a canonical end date, and
+    {' '}{withoutFailureReason} have no assigned failure reason — most of those are still operating, and the rest
+    are cases where the reviewed sources do not support one primary driver. A missing date or reason is shown as
+    missing rather than inferred, and event and evidence counts measure how deeply CYA has documented a case, not
+    how badly it ended. Bankruptcy and restructuring cases also have
+    {' '}<a href="/bankruptcy-cases/">their own register</a>, and
+    {' '}<a href="/failures/">failure reasons</a> regroups the same records by primary driver.
+  </p>
+
+  <nav class="registry-index" aria-label="Platform status groups">
+    {groups.map(({ status, platforms }, index) => (
+      <a href={`#records-${status}`}><span>{String(index + 1).padStart(2, '0')}</span><strong>{label(status)}</strong><em>{platforms.length}</em></a>
+    ))}
+  </nav>
+
+  <div class="registry-groups">
+    {groups.map(({ status, platforms }) => (
+      <section id={`records-${status}`} class="registry-group">
+        <header class="registry-group-head">
+          <div><p class="kicker">Recorded status</p><h3>{label(status)}</h3></div>
+          <strong>{platforms.length} of {allPlatforms.length} platforms</strong>
+        </header>
+        <div class="table-wrap">
+          <table class="cross-ledger">
+            <thead>
+              <tr>
+                <th>Platform</th><th>Customer outcome</th><th>Failure reason</th><th>Years</th><th>Documentation</th>
+                {variant === 'compare' ? <th>Compare</th> : null}
+              </tr>
+            </thead>
+            <tbody>
+              {platforms.map((platform) => {
+                const outcome = getOutcome(platform.id);
+                return (
+                  <tr>
+                    <td data-label="Platform" class="name-cell">
+                      <a href={`/platform/${platform.slug}/`}><strong>{platform.canonical_name}</strong></a>
+                      <small>{label(platform.type)}{platform.country_or_origin ? ` · ${platform.country_or_origin}` : ''}</small>
+                    </td>
+                    <td data-label="Customer outcome">{label(outcome?.outcome_status || 'unknown')}</td>
+                    <td data-label="Failure reason">{platform.failure_reason && platform.failure_reason !== 'unknown' ? label(platform.failure_reason) : 'Not assigned'}</td>
+                    <td data-label="Years">{years(platform)}</td>
+                    <td data-label="Documentation">
+                      {eventCount.get(platform.id) || 0} events · {evidenceCount.get(platform.id) || 0} evidence
+                    </td>
+                    {variant === 'compare' ? (
+                      <td data-label="Compare"><a href={`/compare/?platform=${platform.slug}`}>Start with {platform.canonical_name} →</a></td>
+                    ) : null}
+                  </tr>
+                );
+              })}
+            </tbody>
+          </table>
+        </div>
+      </section>
+    ))}
+  </div>
+</section>
+
+<style>
+  .record-index { margin-top: 46px; min-width: 0; }
+  .record-index > p { max-width: 1040px; }
+  .record-index .registry-group-head h3 { margin-bottom: 0; font-size: 22px; }
+  @media (max-width: 700px) { .record-index { margin-top: 36px; } }
+</style>
