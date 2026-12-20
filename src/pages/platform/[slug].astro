@@ -1,7 +1,7 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import PlatformMaterialConcerns from '../../components/PlatformMaterialConcerns.astro';
-import { allPlatforms, getEvents, getEvidence, getOutcome, getProducts, getTermsRisk, label } from '../../lib/data';
+import { allPlatforms, bankruptcyPlatforms, getEvents, getEvidence, getOutcome, getProducts, getTermsRisk, label } from '../../lib/data';
 
 export function getStaticPaths() {
   return allPlatforms.map((platform) => ({ params: { slug: platform.slug }, props: { platform } }));
@@ -68,6 +68,8 @@ const sourceReviewEvidence = evidence.filter((source) => {
   return notes.includes('verify') || notes.includes('replace') || notes.includes('stronger source') || notes.includes('source review');
 });
 
+const casePlatforms = bankruptcyPlatforms();
+const isBankruptcyCase = casePlatforms.some((item) => item.id === platform.id);
 const relatedPlatforms = allPlatforms
   .filter((item) => item.id !== platform.id)
   .map((item) => {
@@ -119,6 +121,14 @@ const relatedPlatforms = allPlatforms
       <header class="registry-group-head"><div><p class="kicker">Incident research</p><h2>October 2026 Binance-linked DeFi lending response</h2></div></header>
       <p>Read the source-backed analysis of Aave's incident-linked USDT collateral and WETH borrowing, temporary V3/V4 market freezes, and the distinction between precautionary restrictions and proven lender losses.</p>
       <p><a href="/research/binance-aave-lending-spillover/">Read the Aave lending spillover analysis</a></p>
+    </section>
+  ) : null}
+
+  {isBankruptcyCase ? (
+    <section class="registry-group" aria-label="Bankruptcy and restructuring cases">
+      <header class="registry-group-head"><div><p class="kicker">Formal proceeding</p><h2>One of {casePlatforms.length} recorded bankruptcy and restructuring cases</h2></div></header>
+      <p>{platform.canonical_name} is listed among the crypto lending and yield platforms whose record contains a bankruptcy filing, a restructuring, or a bankrupt or restructuring status. The case ledger puts claims and repayment state for all of them side by side.</p>
+      <p><a href="/bankruptcy-cases/">Compare bankruptcy and restructuring cases</a></p>
     </section>
   ) : null}
 

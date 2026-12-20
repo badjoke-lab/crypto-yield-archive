@@ -61,7 +61,7 @@ function recordCard(platform) {
 
   <section class="home-record-section" aria-labelledby="landmark-title">
     <div class="section-heading"><div><p class="kicker">Landmark cases</p><h2 id="landmark-title">Major lending and Earn failures</h2></div><a href="/failures/">Review failure cases →</a></div>
-    <p>Widely reported collapses of crypto lending and Earn platforms, recorded with what customers ultimately received, the terms risk involved, and the evidence behind each record. The archive covers {allPlatforms.length} platforms in total; counts describe this reviewed registry, not a census of the market.</p>
+    <p>Widely reported collapses of crypto lending and Earn platforms, recorded with what customers ultimately received, the terms risk involved, and the evidence behind each record. The archive covers {allPlatforms.length} platforms in total; counts describe this reviewed registry, not a census of the market. Cases that reached a formal proceeding are also gathered on the <a href="/bankruptcy-cases/">bankruptcy and restructuring cases</a> page, with claims and repayment state for each.</p>
     <ul>{landmarkPlatforms.map((platform) => <li><a href={`/platform/${platform.slug}/`}>{platform.canonical_name}</a> · {label(platform.status)}</li>)}</ul>
   </section>
 
