@@ -9,12 +9,13 @@ const withRepayment = platforms.filter((platform) => {
 }).length;
 const ongoingClaims = platforms.filter((platform) => getOutcome(platform.id)?.outcome_status === 'claims_ongoing').length;
 ---
-<BaseLayout title="Bankruptcy cases | Crypto Yield Archive" description="Bankruptcy and restructuring-heavy crypto lending and yield platform records.">
+<BaseLayout title="Bankruptcy cases | Crypto Yield Archive" description={`${platforms.length} crypto lending platforms with a bankruptcy filing or restructuring, including Celsius, BlockFi, Voyager, and Genesis, with claims and repayment state.`}>
   <header class="registry-page-head">
     <div>
       <p class="kicker">Bankruptcy and restructuring</p>
       <h1>Bankruptcy cases</h1>
       <p class="lede">Major bankruptcy, restructuring, liquidation, and creditor-process cases in crypto lending and yield history.</p>
+      <p>A platform appears here when its recorded status is bankrupt or restructuring, or when its chronology contains a bankruptcy filing or a restructuring event. A platform that simply closed, froze withdrawals, or repaid customers without a formal proceeding is not listed, so this page is narrower than <a href="/failures/">failure reasons</a>. Counts describe this reviewed registry, not every crypto insolvency.</p>
     </div>
     <dl class="registry-page-facts">
       <div><dt>Cases</dt><dd>{platforms.length}</dd></div>
