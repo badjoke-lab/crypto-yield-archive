@@ -9,7 +9,7 @@ const withRepayment = platforms.filter((platform) => {
 }).length;
 const ongoingClaims = platforms.filter((platform) => getOutcome(platform.id)?.outcome_status === 'claims_ongoing').length;
 ---
-<BaseLayout title="Bankruptcy cases | Crypto Yield Archive" description={`${platforms.length} crypto lending platforms with a bankruptcy filing or restructuring, including Celsius, BlockFi, Voyager, and Genesis, with claims and repayment state.`}>
+<BaseLayout title="Crypto lending bankruptcy cases, claims and repayment | Crypto Yield Archive" description={`${platforms.length} crypto lending platforms with a bankruptcy filing or restructuring, including Celsius, BlockFi, Voyager, and Genesis, with claims and repayment state.`}>
   <header class="registry-page-head">
     <div>
       <p class="kicker">Bankruptcy and restructuring</p>

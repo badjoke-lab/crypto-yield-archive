@@ -49,7 +49,7 @@ function searchText(platform) {
   return [platform.canonical_name, platform.slug, platform.type, label(platform.type), platform.status, label(platform.status), platform.failure_reason, label(platform.failure_reason), platform.official_domain_original, platform.country_or_origin, platform.launch_date, platform.end_date, outcome?.outcome_status, label(outcome?.outcome_status), outcome?.recovery_type, label(outcome?.recovery_type), terms?.terms_status, label(terms?.terms_status), bestEvidence, label(bestEvidence), ...(platform.aliases || [])].filter(Boolean).join(' ').toLowerCase();
 }
 ---
-<BaseLayout title="Platform registry | Crypto Yield Archive" description="Search, filter, sort, and page through the complete reviewed Crypto Yield Archive platform registry.">
+<BaseLayout title="Crypto lending and yield platform registry | Crypto Yield Archive" description={`All ${allPlatforms.length} reviewed crypto lending, Earn and yield platforms with recorded status, failure reason, customer outcome and terms treatment — active protocols and bankrupt lenders in one registry.`}>
   <article class="platform-registry-page">
     <header class="editorial-head">
       <p class="kicker">Complete registry</p>

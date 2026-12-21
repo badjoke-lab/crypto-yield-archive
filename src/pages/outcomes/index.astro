@@ -12,7 +12,7 @@ const groups = outcomeOrder
 const assigned = allPlatforms.filter((platform) => getOutcome(platform.id)).length;
 const unknown = groups.find(({ group }) => group === 'unknown')?.platforms.length || 0;
 ---
-<BaseLayout title="Outcomes | Crypto Yield Archive" description="Cross-platform customer outcome comparison for crypto lending and yield platforms.">
+<BaseLayout title="Did customers get their crypto back? Customer outcomes | Crypto Yield Archive" description={`Full repayment, partial repayment, claims still ongoing or no recovery: what happened to customer funds at ${allPlatforms.length} crypto lending, Earn and yield platforms, with unknown outcomes left visible.`}>
   <header class="registry-page-head">
     <div>
       <p class="kicker">Customer result ledger</p>
