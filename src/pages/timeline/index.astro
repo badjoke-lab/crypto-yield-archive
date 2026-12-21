@@ -15,7 +15,7 @@ const firstEventDate = [...events].sort((a, b) => String(a.event_date || '').loc
 const latestEventDate = events[0]?.event_date || '—';
 const years = yearOptions.map((year) => ({ year, events: events.filter((event) => String(event.event_date || '').startsWith(year)) }));
 ---
-<BaseLayout title="Timeline | Crypto Yield Archive" description="Chronological event timeline across crypto lending and yield platforms.">
+<BaseLayout title="Crypto lending collapse timeline — every recorded event | Crypto Yield Archive" description={`${events.length} dated events since ${String(firstEventDate).slice(0, 4)} across ${allPlatforms.length} crypto lending and yield platforms: launches, suspended withdrawals, bankruptcy filings, restructurings and repayments.`}>
   <header class="timeline-page-head">
     <div>
       <p class="kicker">Historical event archive</p>

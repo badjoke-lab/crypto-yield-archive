@@ -142,3 +142,57 @@ export function bankruptcyPlatforms(): Platform[] {
     eventsForPlatform(platform.id).some((event) => caseEventTypes.has(event.event_type)),
   );
 }
+
+/**
+ * Search title for a platform record.
+ *
+ * A bare name ("Celsius Network | Crypto Yield Archive") says nothing about
+ * what the record answers, and people search for the case, not the archive:
+ * bankruptcy and claims, suspended withdrawals, whether customers were
+ * repaid. The suffix comes from the recorded status and, for formal
+ * proceedings, from the same bankruptcyPlatforms() test the case ledger
+ * uses, so a platform whose status is "operations ended" but whose
+ * chronology holds a Chapter 11 filing still reads as a bankruptcy record.
+ * Nothing here is inferred beyond those recorded fields, and the title
+ * regenerates when the record changes.
+ */
+export function platformTitle(platform: Platform, isBankruptcyCase: boolean): string {
+  const name = platform.canonical_name;
+  if (platform.status === 'bankrupt') return `${name} bankruptcy, creditor claims and repayment`;
+  if (platform.status === 'restructuring') return `${name} restructuring, creditor claims and repayment`;
+  if (isBankruptcyCase) return `${name} bankruptcy history and customer outcome`;
+  if (platform.status === 'withdrawals_suspended') return `${name} — withdrawals suspended, customer outcome`;
+  if (platform.status === 'operations_ended') return `${name} — operations ended, customer outcome`;
+  if (platform.status === 'limited') return `${name} — limited operations and lending history`;
+  if (platform.status === 'acquired') return `${name} — acquisition and lending history`;
+  if (platform.status === 'rebranded') return `${name} — rebrand and lending history`;
+  if (platform.status === 'inactive') return `${name} — inactive lending platform record`;
+  if (platform.status === 'active') return `${name} lending and yield history`;
+  return `${name} crypto lending record`;
+}
+
+/**
+ * Search description for a platform record, facts first.
+ *
+ * BaseLayout truncates descriptions to 160 characters, so leading with the
+ * editorial summary used to cut most records off mid-sentence before they
+ * said whether the platform is bankrupt, whether claims are still open, or
+ * what happened to customer funds. The recorded status, end date, customer
+ * outcome and failure reason now come first and survive the truncation.
+ * Unknown and not-applicable values are omitted rather than stated.
+ */
+export function platformDescription(platform: Platform, outcome?: Outcome): string {
+  const facts: string[] = [];
+  if (platform.status && platform.status !== 'unknown') {
+    facts.push(`recorded as ${label(platform.status).toLowerCase()}${platform.end_date ? `, ended ${platform.end_date}` : ''}`);
+  }
+  const outcomeStatus = outcome?.outcome_status;
+  if (outcomeStatus && !['unknown', 'not_applicable'].includes(outcomeStatus)) {
+    facts.push(`customer outcome: ${label(outcomeStatus).toLowerCase()}`);
+  }
+  if (platform.failure_reason && platform.failure_reason !== 'unknown') {
+    facts.push(`primary failure reason: ${label(platform.failure_reason).toLowerCase()}`);
+  }
+  const summary = String(platform.summary || '').trim();
+  return facts.length ? `${platform.canonical_name}: ${facts.join('; ')}. ${summary}` : summary;
+}

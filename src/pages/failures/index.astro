@@ -8,7 +8,7 @@ const groups = Array.from(new Set(allPlatforms.map((platform) => platform.failur
 const assigned = allPlatforms.filter((platform) => platform.failure_reason).length;
 const unknown = allPlatforms.length - assigned;
 ---
-<BaseLayout title="Failure reasons | Crypto Yield Archive" description="Cross-platform failure reason groups for crypto lending and yield platforms.">
+<BaseLayout title="Why crypto lending platforms failed — failure reasons | Crypto Yield Archive" description={`Insolvency, counterparty exposure, regulatory action, misconduct and voluntary shutdown: ${assigned} of ${allPlatforms.length} recorded crypto lending and yield platforms grouped by their primary failure reason, with customer outcomes.`}>
   <header class="registry-page-head">
     <div>
       <p class="kicker">Primary historical driver</p>

@@ -12,6 +12,7 @@ interface Props {
   title?: string;
   description?: string;
   robots?: string;
+  breadcrumbName?: string;
 }
 
 const counts = getRecordCounts();
@@ -32,7 +33,8 @@ const metaDescription = normalizedDescription.length > 160
 const currentPath = Astro.url.pathname;
 const siteOrigin = Astro.site ?? new URL(PROJECT.canonicalOrigin);
 const canonicalUrl = new URL(currentPath, siteOrigin).toString();
-const socialImageUrl = new URL('/og/cya-og.svg', siteOrigin).toString();
+// PNG, not the SVG this used to point at: X, Bluesky and Facebook do not render SVG card images, so every shared CYA link showed no image at all. The SVG stays as the favicon.
+const socialImageUrl = new URL('/og/cya-og.png', siteOrigin).toString();
 const correctionUrl = '/corrections/';
 const supportUrl = '/support/';
 const repoUrl = 'https://github.com/badjoke-lab/crypto-yield-archive';
@@ -128,7 +130,7 @@ const datasetJsonLd = {
     .filter(([, route]) => route.endsWith('.json'))
     .map(([name, route]) => ({ '@type': 'DataDownload', name, encodingFormat: 'application/json', contentUrl: `${PROJECT.canonicalOrigin}${route}` })),
 };
-const platformName = String(title).replace(/\s*\|\s*Crypto Yield Archive\s*$/, '');
+const platformName = Astro.props.breadcrumbName || String(title).replace(/\s*\|\s*Crypto Yield Archive\s*$/, '');
 const breadcrumbJsonLd = isPlatformPage ? {
   '@context': 'https://schema.org',
   '@type': 'BreadcrumbList',
@@ -163,7 +165,7 @@ const structuredData = [websiteJsonLd, ...(currentPath === '/' ? [datasetJsonLd]
     <meta property="og:description" content={metaDescription} />
     <meta property="og:url" content={canonicalUrl} />
     <meta property="og:image" content={socialImageUrl} />
-    <meta property="og:image:type" content="image/svg+xml" />
+    <meta property="og:image:type" content="image/png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta property="og:image:alt" content="Crypto Yield Archive" />

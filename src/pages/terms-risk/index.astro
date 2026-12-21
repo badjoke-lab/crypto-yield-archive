@@ -8,7 +8,7 @@ const groups = Array.from(new Set(allTermsRisk.map((term) => term.terms_status |
   .map((status) => ({ status, records: allTermsRisk.filter((term) => (term.terms_status || 'unknown') === status) }));
 const unknown = allTermsRisk.filter((term) => term.terms_status === 'unknown').length;
 ---
-<BaseLayout title="Terms risk | Crypto Yield Archive" description="Asset ownership and terms-risk classifications across crypto lending and yield platforms.">
+<BaseLayout title="Who owned the deposited crypto? Terms risk | Crypto Yield Archive" description={`Whether deposited assets were customer-owned, platform-owned, product-dependent or unclear at ${allPlatforms.length} crypto lending and yield platforms — the terms question that decided many bankruptcy claims.`}>
   <header class="registry-page-head">
     <div>
       <p class="kicker">Asset treatment ledger</p>
