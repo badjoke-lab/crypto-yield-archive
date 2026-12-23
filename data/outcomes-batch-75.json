@@ -5,7 +5,7 @@
     "estimated_recovery_rate": "not_applicable",
     "repayment_started_at": null,
     "repayment_completed_at": null,
-    "repayment_method": "Not applicable as a failure-recovery process. The BITPOINT service is in announced wind-down ahead of its 2026-12-23 end, with accounts and assets migrating to VCTRADE; CYA records the contractual return mechanics without converting the migration into a historical recovery process.",
+    "repayment_method": "Not applicable as a failure-recovery process. The BITPOINT service ended on 2026-12-23 under the VCTRADE integration, with accounts and assets migrating to VCTRADE as announced by the operator; CYA records the contractual return mechanics without converting the migration into a historical recovery process.",
     "claim_process_url": null,
     "affected_products": [
       "BITPOINT 貸して増やす"
@@ -14,8 +14,8 @@
     "jurisdictions": [
       "Japan"
     ],
-    "as_of": "2026-12-10",
-    "last_verified_at": "2026-12-10",
+    "as_of": "2026-12-23",
+    "last_verified_at": "2026-12-23",
     "notes": "Current product mechanics do not prove universal historical repayment performance or a realized recovery percentage. Treatment of in-flight lending positions at migration is not established by the reviewed notices.",
     "confidence": "high"
   }
