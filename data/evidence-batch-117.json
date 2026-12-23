@@ -28,5 +28,34 @@
     "reliability": "high",
     "claim_scope": "event",
     "notes": "Statutory public notice under Article 63-20(3) of the Payment Services Act: partial abolition of the BITPOINT crypto-asset exchange business on 2026-12-23 13:00 JST, staged company transfers on 2026-12-06, 2026-12-13 and 2026-12-20 for customers who do not apply for voluntary transfer, migration of customer money and crypto assets to VCTRADE, and continued proper management after migration."
+  },
+  {
+    "id": "cya_src_b117_0003",
+    "platform_id": "cya_plat_000115",
+    "event_id": "cya_ev_090014",
+    "source_type": "official_statement",
+    "title": "【重要｜12月23日】BITPOINTサービス終了のお知らせ",
+    "url": "https://www.sbivc.co.jp/newsview/y-lpmkm6e",
+    "publisher": "SBI VC Trade",
+    "published_at": "2026-12-22",
+    "archived_url": "https://web.archive.org/web/*/https://www.sbivc.co.jp/newsview/y-lpmkm6e",
+    "accessed_at": "2026-12-23",
+    "reliability": "high",
+    "claim_scope": "event",
+    "notes": "Operator follow-up notice dated December 22, 2026: under the VCTRADE integration the BITPOINT service ends at 13:00 JST on December 23, 2026, the transfer of BITPOINT customers' accounts and assets to VCTRADE is stated as completed, and after the end time the BITPOINT app and web trading tool can no longer be logged into. The notice does not state how lending positions that were in flight at migration were treated."
+  },
+  {
+    "id": "cya_src_b117_0004",
+    "platform_id": "cya_plat_000115",
+    "event_id": "cya_ev_090014",
+    "source_type": "official_statement",
+    "title": "SBI VC Trade official site — post-deadline state observed 2026-12-23",
+    "url": "https://www.sbivc.co.jp/",
+    "publisher": "SBI VC Trade",
+    "archived_url": "https://web.archive.org/web/*/https://www.sbivc.co.jp/",
+    "accessed_at": "2026-12-23",
+    "reliability": "high",
+    "claim_scope": "status",
+    "notes": "First-party site state first observed on December 23, 2026 at 17:05 JST (08:05 UTC), compared against a December 21, 2026 pre-deadline snapshot: the home page and the November 19, 2026 service-end announcement page no longer carry the disclaimer presenting BITPOINT as a separate current service alongside VCTRADE, and the BITPOINT support lending article (https://support.bitpoint.co.jp/hc/ja/articles/51959336194713), a Cloudflare 403 in the baseline, now redirects (302) to https://www.sbivc.co.jp/faqs. bitpoint.co.jp returned the identical regional-block 403 as in the baseline and is not treated as evidence."
   }
 ]

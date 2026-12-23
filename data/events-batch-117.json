@@ -10,6 +10,19 @@
     "event_status_effect": "limited",
     "source_count": 2,
     "confidence": "high",
-    "notes": "Recorded as an announced service wind-down with asset migration, not a failure or repayment event. The 2026-12-23 service end remains a future scheduled date at last verification."
+    "notes": "Recorded as an announced service wind-down with asset migration, not a failure or repayment event. The 2026-12-23 service end was a future scheduled date at last verification; its completion is recorded separately as cya_ev_090014."
+  },
+  {
+    "id": "cya_ev_090014",
+    "platform_id": "cya_plat_000115",
+    "event_type": "operations_ended",
+    "event_date": "2026-12-23",
+    "title": "BITPOINT service ends under the VCTRADE integration",
+    "description": "SBI VC Trade's announcement and statutory public notice of November 19, 2026 set 13:00 JST on December 23, 2026 as the end of the BITPOINT service, after staged transfers of customer accounts and assets to VCTRADE on December 6, 13 and 20. On December 22, 2026 SBI VC Trade published a follow-up notice, 【重要｜12月23日】BITPOINTサービス終了のお知らせ, stating in completed form that the transfer of BITPOINT customers' accounts and assets to VCTRADE is complete, restating the end time of 13:00 JST on December 23, 2026 and that the BITPOINT app and web trading tool can no longer be logged into after that time. The follow-up was first observed on December 23, 2026 at 17:05 JST (08:05 UTC), after SBI VC Trade's scheduled 13:00-17:00 JST maintenance window that day, against a pre-deadline snapshot taken on December 21, 2026. In the same observation, SBI VC Trade's home page and the November 19, 2026 announcement page no longer carried the pre-deadline disclaimer presenting BITPOINT as a separate current service alongside VCTRADE, and the BITPOINT support lending article, which returned a Cloudflare 403 in the baseline, redirected (302) to SBI VC Trade's FAQ page. bitpoint.co.jp itself returned the identical regional-block 403 as in the baseline and is not treated as evidence either way. The lending service recorded here operated within BITPOINT, so it ends with the service that hosted it. The reviewed notices still do not establish how lending positions that were in flight at migration were treated.",
+    "impact_level": "high",
+    "event_status_effect": "operations_ended",
+    "source_count": 2,
+    "confidence": "high",
+    "notes": "bitpoint.co.jp returns a regional block from outside Japan, so the lending pages themselves could not be read before or after the deadline; this rests on SBI VC Trade's own publications and on the response of the BITPOINT domain. VCTRADE having a lending product is not evidence that BITPOINT lending balances moved to it on the same terms, and no repayment or recovery claim is made here."
   }
 ]
