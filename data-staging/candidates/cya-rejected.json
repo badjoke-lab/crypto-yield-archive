@@ -30,13 +30,15 @@
     "domain": "wefi.co",
     "country_or_origin": "Costa Rica / Canada / jurisdiction-dependent",
     "platform_type_guess": "cloud_mining_token_rewards",
-    "status_guess": "active",
+    "status_guess": "unknown",
     "major_event": "Current WeFi operates an onchain/deobank-style crypto platform with WFI cloud-based mining and loyalty/token rewards; the public site also markets up to 18% APR around stablecoins while separately stating that high-yield stablecoin savings and loans are coming soon",
     "primary_sources": [
       "https://www.wefi.co/",
       "https://documents.wefi.co/terms_and_conditions_wefi.pdf",
       "https://www.wefi.co/technology",
-      "https://gitbook.wefi.co/"
+      "https://gitbook.wefi.co/",
+      "https://www.wefi.co/platform",
+      "https://documents.wefi.co/terms_and_conditions_wefi.pdf#page=18"
     ],
     "secondary_sources": [],
     "duplicate_check": {
@@ -45,9 +47,9 @@
       "notes": "Exact CYA repository searches for WeFi, wefi.co and wefi.xyz returned no canonical identity match before this scope decision. The Issue #186 discovery identity resolves to the current wefi.co ecosystem promoted in Japanese high-yield/mining material, not the separate legacy WeFi Finance lending protocol at wefi.xyz."
     },
     "decision": "out_of_scope",
-    "notes": "Phase 10 identity/scope review resolves the watchlist item to the current WeFi ecosystem at wefi.co. First-party material describes Cloud-Based Mining as hardware-free WFI token distribution/reward infrastructure and the current platform as exchange, payments, custody, cards and token/loyalty infrastructure. The June 1, 2026 Terms state that WeFi is not a bank, does not accept deposits on a banking balance sheet, and does not use user funds for lending or credit creation. The public site uses yield/APR language and shows 'up to 18% APR' around stablecoins, but the same current surface explicitly labels high-yield stablecoin savings up to 18% and loans as 'coming soon'; reviewed sources therefore do not establish a live CeFi interest/savings product with durable deposit, return, redemption and counterparty mechanics. CYA's fixed scope focuses on CeFi lending and yield platforms and does not treat token mining/distribution by itself as a yield-platform record. The separate wefi.xyz identity is a DeFi lending/leverage protocol and is also outside the initial CeFi-focused scope. Do not create a canonical CYA platform from either identity under this watchlist item. Re-review wefi.co if a live stablecoin savings/interest product launches with first-party terms and product mechanics.",
+    "notes": "Phase 10 identity/scope review resolves the watchlist item to the current WeFi ecosystem at wefi.co. First-party material describes Cloud-Based Mining as hardware-free WFI token distribution/reward infrastructure and the current platform as exchange, payments, custody, cards and token/loyalty infrastructure. The June 1, 2026 Terms state that WeFi is not a bank, does not accept deposits on a banking balance sheet, and does not use user funds for lending or credit creation. The public site uses yield/APR language and shows 'up to 18% APR' around stablecoins, but the same current surface explicitly labels high-yield stablecoin savings up to 18% and loans as 'coming soon'; reviewed sources therefore do not establish a live CeFi interest/savings product with durable deposit, return, redemption and counterparty mechanics. CYA's fixed scope focuses on CeFi lending and yield platforms and does not treat token mining/distribution by itself as a yield-platform record. The separate wefi.xyz identity is a DeFi lending/leverage protocol and is also outside the initial CeFi-focused scope. Do not create a canonical CYA platform from either identity under this watchlist item. Re-review wefi.co if a live stablecoin savings/interest product launches with first-party terms and product mechanics. | 2026-12-24 review: The current WeFi identity remains wefi.co; published platform and terms material describes payment/card forms as plans or product categories but issuer and actual issuance remain unknown. The cited BaFin warning could not be retrieved and is not treated as verified. Review did not establish a live stablecoin savings or lending product or a CYA-relevant outcome. Keep out_of_scope; do not conflate with wefi.xyz.",
     "first_seen_at": "2026-08-12",
-    "last_reviewed_at": "2026-08-13"
+    "last_reviewed_at": "2026-12-24"
   },
   {
     "candidate_id": "cya_candidate_000114",
@@ -56,11 +58,12 @@
     "domain": "xeradao.com",
     "country_or_origin": "Global / operator jurisdiction unresolved",
     "platform_type_guess": "defi_staking_token_rewards",
-    "status_guess": "active",
+    "status_guess": "unknown",
     "major_event": "Current Luxera/XERA DAO ecosystem combines blockchain payments and token staking; first-party material describes the XERA protocol as non-custodial and explicitly refers to stakers and node operators, while current user-facing guides show active wallet-connected XERA staking with fixed lock periods",
     "primary_sources": [
       "https://about.xeradao.com/",
-      "https://xeradao.com/"
+      "https://xeradao.com/",
+      "https://www.afm.nl/nl-nl/consumenten/waarschuwingen/bekijk-de-waarschuwingen/x/xera-httpsxerapro-and-httpswebxerapro"
     ],
     "secondary_sources": [
       "https://note.com/fond_flea9887/n/n47f8c21b9f6c",
@@ -72,9 +75,9 @@
       "notes": "Exact CYA repository searches for Luxera, XERA DAO, xeradao.com, xera.pro, Xera Global and cya_candidate_000114 returned no canonical or staging match before this decision. The current Luxera/XERA DAO identity at xeradao.com is kept distinct from the older ASIC/Moneysmart alert identity Xera/Xera Global at xera.pro and web.xera.pro."
     },
     "decision": "out_of_scope",
-    "notes": "Phase 10 identity review resolves the Issue #186 XERA watchlist item to the current Luxera/XERA DAO ecosystem at xeradao.com. First-party about material describes XERA primarily as a DAO token/payment ecosystem and states that the protocol is non-custodial, that no one can access or control stakers' funds, and that independent node operators participate in the protocol. Current user-facing material confirms active wallet-connected XERA staking and lock periods, but those referral guides and third-party Luxera promotional sites are discovery/support evidence and must not establish canonical return rates or safety claims. Under CYA's fixed initial scope, generic non-custodial token staking without a verified major suspension, customer-outcome, failure, or regulatory event is not prioritized and should not consume a canonical platform ID. This is a scope decision only, not a fraud, safety, solvency or return-quality classification. A separate ASIC/Moneysmart investor-alert entry exists for Xera/Xera Global at xera.pro and web.xera.pro, added in April 2024; that older identity predates and is not evidence against the current xeradao.com Luxera identity, so the two must not be conflated. Re-review Luxera/XERA DAO only if CYA expands its scope or if first-party/regulatory evidence establishes a material staking freeze, access/outcome event, shutdown, or other historically significant change. Advertised staking rates remain issuer/promoter claims and are not verified realized yield.",
+    "notes": "Phase 10 identity review resolves the Issue #186 XERA watchlist item to the current Luxera/XERA DAO ecosystem at xeradao.com. First-party about material describes XERA primarily as a DAO token/payment ecosystem and states that the protocol is non-custodial, that no one can access or control stakers' funds, and that independent node operators participate in the protocol. Current user-facing material confirms active wallet-connected XERA staking and lock periods, but those referral guides and third-party Luxera promotional sites are discovery/support evidence and must not establish canonical return rates or safety claims. Under CYA's fixed initial scope, generic non-custodial token staking without a verified major suspension, customer-outcome, failure, or regulatory event is not prioritized and should not consume a canonical platform ID. This is a scope decision only, not a fraud, safety, solvency or return-quality classification. A separate ASIC/Moneysmart investor-alert entry exists for Xera/Xera Global at xera.pro and web.xera.pro, added in April 2024; that older identity predates and is not evidence against the current xeradao.com Luxera identity, so the two must not be conflated. Re-review Luxera/XERA DAO only if CYA expands its scope or if first-party/regulatory evidence establishes a material staking freeze, access/outcome event, shutdown, or other historically significant change. Advertised staking rates remain issuer/promoter claims and are not verified realized yield. | 2026-12-24 review: The first-party XERA DAO description continues to identify non-custodial staking. AFM's older 2024 warning refers to xera.pro / webxerapro, not established as xeradao.com; do not attribute it to the latter. No new evidence establishes a significant staking-access or customer-outcome event for this identity. Keep out_of_scope.",
     "first_seen_at": "2026-08-12",
-    "last_reviewed_at": "2026-08-13"
+    "last_reviewed_at": "2026-12-24"
   },
   {
     "candidate_id": "cya_candidate_000115",
@@ -83,7 +86,7 @@
     "domain": "cryptodao.pro",
     "country_or_origin": "Global / decentralized / operator jurisdiction unresolved",
     "platform_type_guess": "defi_staking_rebase",
-    "status_guess": "active",
+    "status_guess": "unknown",
     "major_event": "Current Crypto DAO operates an on-chain PRO-token staking/bonding ecosystem with rebase rewards, DAO rewards, governance and referral/team functions; the project's public smart-contract repository includes staking, treasury, reserve-backing and bonding contracts, while current interfaces remain active",
     "primary_sources": [
       "https://www.cryptodao.pro/",
@@ -101,9 +104,9 @@
       "notes": "Exact CYA repository searches for Crypto DAO, cryptodao.pro, cryptodao.club and cya_candidate_000115 returned no canonical or staging match before this decision. The current cryptodao.pro identity is not the unrelated legacy cryptodao.com exchange listing/history."
     },
     "decision": "out_of_scope",
-    "notes": "Phase 10 identity/scope review resolves the watchlist CDAO item to the current Crypto DAO at cryptodao.pro, with a live companion interface at cryptodao.club and a public repository self-described as the official Crypto DAO documentation repository. The live interface exposes staking, sub-token staking, bonds, DAO rewards, governance and swap functions and links referral activity back to cryptodao.pro. The project's StakingPool smart contract implements on-chain stake/unstake and rebase mechanics around token contracts and a reward manager, supporting classification as a DeFi/on-chain staking protocol rather than a centralized interest account. Current user-facing guides describe PRO staking, fixed lock periods, auto-compounding/rebase earnings, vesting and referral mechanics, but those guides are discovery/support evidence and must not establish canonical rates or realized returns. No verified major shutdown, staking freeze, customer-loss/outcome process, or regulator action tied to the current cryptodao.pro identity was found in this first pass. Under CYA's fixed initial scope, generic DeFi/rebase token staking without a historically significant suspension/outcome/failure event is not prioritized and should not consume a canonical platform ID. This is a scope decision only, not a fraud, safety, solvency or sustainability classification. Re-review if CYA expands into generic DeFi staking or if authoritative evidence establishes a material withdrawal/staking restriction, protocol failure, regulator action or customer-outcome event. Any advertised APR/APY or theoretical compounding result remains an issuer/promoter claim, not verified realized yield.",
+    "notes": "Phase 10 identity/scope review resolves the watchlist CDAO item to the current Crypto DAO at cryptodao.pro, with a live companion interface at cryptodao.club and a public repository self-described as the official Crypto DAO documentation repository. The live interface exposes staking, sub-token staking, bonds, DAO rewards, governance and swap functions and links referral activity back to cryptodao.pro. The project's StakingPool smart contract implements on-chain stake/unstake and rebase mechanics around token contracts and a reward manager, supporting classification as a DeFi/on-chain staking protocol rather than a centralized interest account. Current user-facing guides describe PRO staking, fixed lock periods, auto-compounding/rebase earnings, vesting and referral mechanics, but those guides are discovery/support evidence and must not establish canonical rates or realized returns. No verified major shutdown, staking freeze, customer-loss/outcome process, or regulator action tied to the current cryptodao.pro identity was found in this first pass. Under CYA's fixed initial scope, generic DeFi/rebase token staking without a historically significant suspension/outcome/failure event is not prioritized and should not consume a canonical platform ID. This is a scope decision only, not a fraud, safety, solvency or sustainability classification. Re-review if CYA expands into generic DeFi staking or if authoritative evidence establishes a material withdrawal/staking restriction, protocol failure, regulator action or customer-outcome event. Any advertised APR/APY or theoretical compounding result remains an issuer/promoter claim, not verified realized yield. | 2026-12-24 review: The project repository describes PRO/sPRO on-chain staking. The current site was observed in a loading state; this does not establish service cessation, inability to withdraw, or customer outcome. Distinct from cryptodao.com; generic token staking still lacks an established material event. Keep out_of_scope.",
     "first_seen_at": "2026-08-12",
-    "last_reviewed_at": "2026-08-13"
+    "last_reviewed_at": "2026-12-24"
   },
   {
     "candidate_id": "cya_candidate_000117",
@@ -112,14 +115,16 @@
     "domain": "cryptopawn.io",
     "country_or_origin": "Japan",
     "platform_type_guess": "crypto_collateralized_borrowing",
-    "status_guess": "active",
+    "status_guess": "unknown",
     "major_event": "Current CryptoPawn is a borrower-side crypto-collateralized cash-loan service operated by BitHills Inc.; customers pledge crypto assets as collateral and receive Japanese-yen loans, while staking rewards, airdrops and similar economic rights arising from collateral belong to BitHills unless it chooses to pass some or all of them to the borrower",
     "primary_sources": [
       "https://cryptopawn.io/",
       "https://cryptopawn.io/faq/",
       "https://cryptopawn.io/company/",
       "https://cryptopawn.io/privacy/",
-      "https://lp.cryptopawn.io/"
+      "https://lp.cryptopawn.io/",
+      "https://www.fsa.go.jp/ordinary/chuui/bithills_inc._keikokushiryo.pdf",
+      "https://cryptopawn.io/news/japan-residents-loan-update/"
     ],
     "secondary_sources": [],
     "duplicate_check": {
@@ -128,8 +133,114 @@
       "notes": "Exact CYA repository searches for CryptoPawn and cya_candidate_000117 returned no existing identity match before staging. The Issue #186 target resolves to the Japanese cryptopawn.io service operated by BitHills Inc.; it is distinct from the separate US cryptopawn.com / CryptoPawn, Inc. pawn-lending identity."
     },
     "decision": "out_of_scope",
-    "notes": "Phase 10 identity/scope review resolves the watchlist CryptoPawn item to cryptopawn.io, operated by BitHills Inc. First-party company, FAQ and service pages consistently describe a borrower-side product: a customer pledges BTC, ETH, USDT and other crypto assets as collateral, receives a cash/Japanese-yen loan, pays borrowing interest and receives the collateral back after repayment. The FAQ states that staking rewards, airdrops, hard-fork rights and other economic value arising from pledged collateral belong to BitHills during the custody period, with any pass-through to the customer left to BitHills' discretion. That clause does not establish a public depositor interest/yield account; it is part of the collateral-loan economics. CYA's fixed initial scope is a CeFi lending/yield archive centered on customer-side yield/interest products and historically significant access/outcome events, not a general catalog of crypto-backed borrowing services. No separate public lender/investor yield product tied to the cryptopawn.io identity was found in the reviewed first-party material. Accordingly this identity is out of current CYA scope. This is a scope decision only and is not a safety, solvency, licensing, tax or return-quality assessment. Do not import claims from the separate cryptopawn.com identity into this record. Re-review only if BitHills launches a public crypto interest/lending product for depositors or if CYA formally expands to borrower-side crypto-backed lending.",
+    "notes": "Phase 10 identity/scope review resolves the watchlist CryptoPawn item to cryptopawn.io, operated by BitHills Inc. First-party company, FAQ and service pages consistently describe a borrower-side product: a customer pledges BTC, ETH, USDT and other crypto assets as collateral, receives a cash/Japanese-yen loan, pays borrowing interest and receives the collateral back after repayment. The FAQ states that staking rewards, airdrops, hard-fork rights and other economic value arising from pledged collateral belong to BitHills during the custody period, with any pass-through to the customer left to BitHills' discretion. That clause does not establish a public depositor interest/yield account; it is part of the collateral-loan economics. CYA's fixed initial scope is a CeFi lending/yield archive centered on customer-side yield/interest products and historically significant access/outcome events, not a general catalog of crypto-backed borrowing services. No separate public lender/investor yield product tied to the cryptopawn.io identity was found in the reviewed first-party material. Accordingly this identity is out of current CYA scope. This is a scope decision only and is not a safety, solvency, licensing, tax or return-quality assessment. Do not import claims from the separate cryptopawn.com identity into this record. Re-review only if BitHills launches a public crypto interest/lending product for depositors or if CYA formally expands to borrower-side crypto-backed lending. | 2026-12-24 review: Japan FSA warning dated 2026-09-11 concerns BitHills. The service's 2026-09-18 notice for Japan residents states new borrowing/interest suspension and existing repayment in crypto only; collateral-return claims are operator statements, with actual return outcomes unverified. These are borrower-side terms, not confirmation of a separate depositor-yield product. Keep existing out_of_scope determination; do not infer failure or completed return.",
     "first_seen_at": "2026-08-12",
-    "last_reviewed_at": "2026-08-13"
+    "last_reviewed_at": "2026-12-24"
+  },
+  {
+    "candidate_id": "cya_candidate_000153",
+    "canonical_name": "Clend",
+    "aliases": [],
+    "domain": "clend.io",
+    "country_or_origin": "United States (self-described; unverified)",
+    "platform_type_guess": "crypto_backed_borrowing",
+    "status_guess": "unknown",
+    "major_event": "Earlier public materials describe a lending/borrowing product; the current observed 401 response does not establish closure.",
+    "primary_sources": [
+      "https://clend.io/about/",
+      "https://clend.io/terms/"
+    ],
+    "secondary_sources": [],
+    "duplicate_check": {
+      "checked_at": "2026-12-24",
+      "matched_platform_ids": [],
+      "notes": "No exact identity/name/domain match in canonical platform records or existing candidate files at base 103869a4; identity and scope need review before any promotion."
+    },
+    "decision": "out_of_scope",
+    "notes": "The site self-identifies R0 Inc NYC; that claim does not independently establish operator jurisdiction. No separate customer-yield product or attributable material yield outcome identified in the completed review. Scope decision only; no withdrawal, repayment, shutdown or safety conclusion.",
+    "first_seen_at": "2026-12-24",
+    "last_reviewed_at": "2026-12-24"
+  },
+  {
+    "candidate_id": "cya_candidate_000154",
+    "canonical_name": "King&Queen",
+    "aliases": [
+      "King and Queen"
+    ],
+    "domain": "kingandqueen.foundation",
+    "country_or_origin": null,
+    "platform_type_guess": "partner_activity_token_rewards",
+    "status_guess": "unknown",
+    "major_event": "Issuer material describes token rewards from using partner services including FX.",
+    "primary_sources": [
+      "https://kingandqueen.foundation/",
+      "https://kingandqueen.foundation/news/switch-from-taritali"
+    ],
+    "secondary_sources": [],
+    "duplicate_check": {
+      "checked_at": "2026-12-24",
+      "matched_platform_ids": [],
+      "notes": "No exact identity/name/domain match in canonical platform records or existing candidate files at base 103869a4; identity and scope need review before any promotion."
+    },
+    "decision": "out_of_scope",
+    "notes": "Partner-activity rebates/rewards are not established as deposit interest or invested-principal yield. Official service identity and present operation/withdrawal outcomes are unconfirmed. Scope decision only.",
+    "first_seen_at": "2026-12-24",
+    "last_reviewed_at": "2026-12-24"
+  },
+  {
+    "candidate_id": "cya_candidate_000155",
+    "canonical_name": "TAG Markets",
+    "aliases": [
+      "TAG Markets × SONIC AI",
+      "TAG Markets × CopyX"
+    ],
+    "domain": "tagmarkets.com",
+    "country_or_origin": null,
+    "platform_type_guess": "cfd_trading_and_copy_trading",
+    "status_guess": "unknown",
+    "major_event": "SONIC AI's 2026-12-02 statement (corrected 2026-12-16) describes gold CFD losses and restrictions on principal in trades; profit withdrawal availability is an operator claim.",
+    "primary_sources": [
+      "https://sonicaitrading.com/podcast/what-happened-to-sonic-hedged-positions",
+      "https://www.tagmarkets.com/client-agreement/",
+      "https://www.fma.gv.at/en/the-fma-warns-about-concluding-transactions-with-tag-markets-t-m-financial-ltd-tag-markets-ltd/",
+      "https://www.cssf.lu/en/2026/06/warning-concerning-the-website-www-tagmarkets-com/",
+      "https://lautorite.qc.ca/en/general-public/media-centre/investor-warnings/investor-warnings-sheet/tag-markets",
+      "https://bafin.de/SharedDocs/Veroeffentlichungen/DE/Verbrauchermitteilung/unerlaubte/2026/meldung_2026_11_26_tagmarkets.html"
+    ],
+    "secondary_sources": [],
+    "duplicate_check": {
+      "checked_at": "2026-12-24",
+      "matched_platform_ids": [],
+      "notes": "No exact identity/name/domain match in canonical platform records or existing candidate files at base 103869a4; identity and scope need review before any promotion."
+    },
+    "decision": "out_of_scope",
+    "notes": "Regulatory notices relate to TAG Markets. Reviewed terms describe CFD/copy trading, not an established crypto lending/yield product. Treat SONIC AI and CopyX as related discovery targets rather than duplicate operators. Actual withdrawal outcomes are not verified; scope decision does not determine legality, solvency or safety.",
+    "first_seen_at": "2026-12-24",
+    "last_reviewed_at": "2026-12-24"
+  },
+  {
+    "candidate_id": "cya_candidate_000156",
+    "canonical_name": "MWR Life",
+    "aliases": [
+      "MWR (watchlist target)"
+    ],
+    "domain": null,
+    "country_or_origin": null,
+    "platform_type_guess": "travel_membership",
+    "status_guess": "unknown",
+    "major_event": "Central Bank of Russia warning dated 2025-09-01 (updated 2026-07-17) reports financial-pyramid indicators.",
+    "primary_sources": [
+      "https://www.cbr.ru/eng/inside/warning-list/detail/?id=11201"
+    ],
+    "secondary_sources": [],
+    "duplicate_check": {
+      "checked_at": "2026-12-24",
+      "matched_platform_ids": [],
+      "notes": "No exact identity/name/domain match in canonical platform records or existing candidate files at base 103869a4; identity and scope need review before any promotion."
+    },
+    "decision": "out_of_scope",
+    "notes": "The warning concerns the MWR Life travel membership identity. Do not conflate with MWR Financial or infer that any separate crypto lending/yield service is involved. Registry scope decision only; no adjudication, customer outcome or operating-status conclusion.",
+    "first_seen_at": "2026-12-24",
+    "last_reviewed_at": "2026-12-24"
   }
 ]
