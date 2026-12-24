@@ -40,15 +40,23 @@
     "domain": "9d-assets.gitbook.io",
     "country_or_origin": "Global / operator jurisdiction unresolved",
     "platform_type_guess": "exchange_staking_rwa_yield",
-    "status_guess": "active",
+    "status_guess": "unknown",
     "major_event": "Active 9D Assets ecosystem is promoted and accessed through CoinChief with staking/yield participation; first-party 9D documentation attributes yield generation to BTC mining, DeFi lending, AI-managed funds and trading, while current CoinChief surfaces show an Earn section and official 9D Assets/CCP announcements",
-    "primary_sources": ["https://9d-assets.gitbook.io/9d-assets-docs/what-is-9d", "https://9d-assets.gitbook.io/9d-assets-docs/what-is-9d/the-9-pillars-of-9d", "https://9d-assets.gitbook.io/9d-assets-docs/faqs", "https://9d-assets.gitbook.io/9d-assets-docs/roadmap", "https://www.coinchief.live/en_US/"],
+    "primary_sources": [
+      "https://9d-assets.gitbook.io/9d-assets-docs/what-is-9d",
+      "https://9d-assets.gitbook.io/9d-assets-docs/what-is-9d/the-9-pillars-of-9d",
+      "https://9d-assets.gitbook.io/9d-assets-docs/faqs",
+      "https://9d-assets.gitbook.io/9d-assets-docs/roadmap",
+      "https://www.coinchief.live/en_US/",
+      "https://coinchief.freshdesk.com/zh-CN/support/solutions/articles/154000262174-omnix-official-announcement-strategic-brand-upgrade-a-new-era-of-the-all-sector-financial-ecosyste",
+      "https://www.omnix.vin/"
+    ],
     "secondary_sources": ["https://coinmarketcap.com/exchanges/coinchief/", "https://note.com/9dassets/n/n6c269c73a82d", "https://note.com/9dassets/n/n44c20c5960b8"],
     "duplicate_check": {"checked_at": "2026-08-13", "matched_platform_ids": [], "notes": "Exact repository searches for 9D Assets, Coin Chief and coinchief returned no canonical CYA identity match before staging. Exact search found no prior use of cya_candidate_000111. The hardened full-corpus candidate scanner remains authoritative before any promotion."},
     "decision": "needs_research",
-    "notes": "Phase 10 first pass confirms strong CYA adjacency but does not yet support canonical promotion. First-party 9D docs describe an RWA infrastructure that explicitly includes yield generation, BTC-mining yield, a DeFi-native lending protocol, AI-managed funds and trading. CoinChief's current official surface contains an Earn navigation item and multiple official 9D Assets/CCP announcements, supporting an operational relationship. Secondary user-facing material says 9D staking is performed inside CoinChief and describes daily rewards/asset-pack mechanics, but those referral/support pages are discovery evidence only and must not be used to establish canonical return or redemption terms. Resolve first-party staking product terms, exact deposit/lockup/redemption mechanics, the CoinChief/9D legal and contractual relationship, custody/asset ownership, whether StaX/9D token participation is a centralized Earn product versus token/RWA participation, and the launch date before add_now. Do not convert community claims such as daily 1% or monthly 20% into issuer-verified or realized yield. CoinChief's public site currently identifies Coin Chief Tech INC and is independently listed as an exchange, but licensing/safety claims must be separately verified before use as canonical protection claims.",
+    "notes": "Phase 10 first pass confirms strong CYA adjacency but does not yet support canonical promotion. First-party 9D docs describe an RWA infrastructure that explicitly includes yield generation, BTC-mining yield, a DeFi-native lending protocol, AI-managed funds and trading. CoinChief's current official surface contains an Earn navigation item and multiple official 9D Assets/CCP announcements, supporting an operational relationship. Secondary user-facing material says 9D staking is performed inside CoinChief and describes daily rewards/asset-pack mechanics, but those referral/support pages are discovery evidence only and must not be used to establish canonical return or redemption terms. Resolve first-party staking product terms, exact deposit/lockup/redemption mechanics, the CoinChief/9D legal and contractual relationship, custody/asset ownership, whether StaX/9D token participation is a centralized Earn product versus token/RWA participation, and the launch date before add_now. Do not convert community claims such as daily 1% or monthly 20% into issuer-verified or realized yield. CoinChief's public site currently identifies Coin Chief Tech INC and is independently listed as an exchange, but licensing/safety claims must be separately verified before use as canonical protection claims. | 2026-12-24 review: 9D public docs remain discovery evidence for product scope; staking terms, asset custody and redemption outcome remain unresolved. CoinChief announced the OmniX name on 2026-09-21; this does not establish a customer-asset migration, legal continuity or a new 9D contract. Keep needs_research.",
     "first_seen_at": "2026-08-12",
-    "last_reviewed_at": "2026-08-13"
+    "last_reviewed_at": "2026-12-24"
   },
   {
     "candidate_id": "cya_candidate_000113",
@@ -57,13 +65,17 @@
     "domain": "zenta-system.com",
     "country_or_origin": "United States / claimed Washington registration / operator unresolved",
     "platform_type_guess": "centralized_yield",
-    "status_guess": "active",
+    "status_guess": "unknown",
     "major_event": "Current Zenta System discovery material describes active USDT/BTC/ETH deposit plans with business-day returns, term lockups and referral compensation, but the official zenta-system.com surface is JavaScript-only in the available crawler and first-party legal/product terms have not yet been retrieved for canonical verification",
-    "primary_sources": ["https://zenta-system.com/"],
+    "primary_sources": [
+      "https://zenta-system.com/",
+      "https://www.sec.gov/Archives/edgar/data/2144442/000214444226000001/xslFormDX01/primary_doc.xml"
+    ],
     "secondary_sources": ["https://bitradexinfo.com/info/zenta-system/", "https://crypto-ai-info.com/info/zenta-system/", "https://behindmlm.com/mlm-reviews/zenta-system-review-multi-ruse-mlm-crypto-ponzi/", "https://note.com/next_asset_lab/n/nc2a509fdbdd7"],
     "duplicate_check": {"checked_at": "2026-08-13", "matched_platform_ids": [], "notes": "Exact CYA repository searches for Zenta, zenta-system.com, zenta.exchange and cya_candidate_000113 returned no canonical or staging identity match before allocation. The watchlist target is provisionally resolved to zenta-system.com, not the unrelated zenta.exchange portfolio-tracker identity. Hardened full-corpus scanning remains authoritative."},
     "decision": "needs_research",
-    "notes": "Phase 10 first pass confirms strong CYA scope fit but not promotion readiness. Multiple independent/referral discovery sources consistently describe One Day, Core, Base and Stake programs using USDT/BTC/ETH, with daily/business-day return ranges, term lockups and differing principal/reward release mechanics. Those figures and mechanics are not promoted because the available official zenta-system.com page renders only a JavaScript shell to the research crawler and no first-party Terms, plan contract, custody/asset-use terms or withdrawal agreement has yet been retrieved for canonical verification. Resolve legal operator, first-party product terms, custody/asset ownership/reuse, exact plan and redemption rules, launch chronology, source-of-yield claims and any regulatory/licensing representation before add_now. Do not classify the platform as a Ponzi/scam based on a review site and do not convert advertised daily rates into verified realized yield."
+    "notes": "Phase 10 first pass confirms strong CYA scope fit but not promotion readiness. Multiple independent/referral discovery sources consistently describe One Day, Core, Base and Stake programs using USDT/BTC/ETH, with daily/business-day return ranges, term lockups and differing principal/reward release mechanics. Those figures and mechanics are not promoted because the available official zenta-system.com page renders only a JavaScript shell to the research crawler and no first-party Terms, plan contract, custody/asset-use terms or withdrawal agreement has yet been retrieved for canonical verification. Resolve legal operator, first-party product terms, custody/asset ownership/reuse, exact plan and redemption rules, launch chronology, source-of-yield claims and any regulatory/licensing representation before add_now. Do not classify the platform as a Ponzi/scam based on a review site and do not convert advertised daily rates into verified realized yield. | 2026-12-24 review: SEC Form D dated 2026-07-15 was identified, but the filing does not establish the identity of the website operator or applicable customer-product terms and is not SEC approval. No verified operational, withdrawal or repayment outcome. Keep needs_research.",
+    "last_reviewed_at": "2026-12-24"
   },
   {
     "candidate_id": "cya_candidate_000116",
@@ -72,14 +84,129 @@
     "domain": "ocagent.io",
     "country_or_origin": "Global / operator jurisdiction unresolved",
     "platform_type_guess": "centralized_yield_ai_arbitrage",
-    "status_guess": "active",
+    "status_guess": "unknown",
     "major_event": "Current iOrca/ORCA discovery material describes USDT-funded fixed-term yield packages whose advertised returns are attributed to AI-assisted prediction-market arbitrage; the live dapp.ocagent.io registration surface identifies itself as iOrca, requires wallet connection and agreement to Terms, Privacy and Risk Disclosure, but first-party product and legal terms are not yet available in a stable researchable form",
-    "primary_sources": ["https://dapp.ocagent.io/home/login/create?ref=31409255"],
+    "primary_sources": [
+      "https://dapp.ocagent.io/home/login/create?ref=31409255",
+      "https://www.sec.gov/Archives/edgar/data/2133924/000213392426000001/0002133924-26-000001-index.html"
+    ],
     "secondary_sources": ["https://note.com/bakuniki_japan/n/nfb3ad33d81e6", "https://note.com/rich_tucan5943/n/nb4c463026440"],
     "duplicate_check": {"checked_at": "2026-08-13", "matched_platform_ids": [], "notes": "Exact CYA repository searches for iOrca, ocagent.io, ORCA System, orca.so and cya_candidate_000116 returned no identity match before staging. The Issue #186 watchlist target is the iOrca/OC Agent yield program at dapp.ocagent.io, not the unrelated Solana Orca DEX at orca.so."},
     "decision": "needs_research",
-    "notes": "Phase 10 identity review resolves the watchlist ORCA item to the live iOrca registration surface under dapp.ocagent.io. The official registration page requires username, affiliate code, wallet connection and acceptance of Terms of Service, Privacy Policy and Risk Disclosure, establishing an active financial-product surface but not the underlying economic contract. Current Japanese discovery/referral material consistently describes BNB-chain USDT deposits, minimum participation around 100 USDT, 10/90/180/360-day packages, principal lockups, daily USDT rewards sent to a wallet, check-in-based reward increases, referral ranks and a temporary doubled-deposit campaign; it attributes yield to AI agents exploiting price/probability differences across prediction markets. Those mechanics and rates remain discovery claims because the first-party Terms/Risk pages could not be retrieved reliably in this pass and no stable first-party documentation for package rates, custody, asset reuse, redemption, source of yield or operator identity was found. A claimed relationship to Nodepay is likewise unverified and must not be canonicalized. Resolve legal operator/jurisdiction, first-party Terms and Risk Disclosure, deposit/custody/asset-use treatment, package lock/redemption rules, reward calculation, withdrawal rights, launch chronology, source-of-yield claims and any campaign liabilities before add_now. Do not confuse this candidate with Orca's Solana AMM/xORCA staking product and do not convert advertised daily rates or campaign credits into verified realized return or principal repayment.",
+    "notes": "Phase 10 identity review resolves the watchlist ORCA item to the live iOrca registration surface under dapp.ocagent.io. The official registration page requires username, affiliate code, wallet connection and acceptance of Terms of Service, Privacy Policy and Risk Disclosure, establishing an active financial-product surface but not the underlying economic contract. Current Japanese discovery/referral material consistently describes BNB-chain USDT deposits, minimum participation around 100 USDT, 10/90/180/360-day packages, principal lockups, daily USDT rewards sent to a wallet, check-in-based reward increases, referral ranks and a temporary doubled-deposit campaign; it attributes yield to AI agents exploiting price/probability differences across prediction markets. Those mechanics and rates remain discovery claims because the first-party Terms/Risk pages could not be retrieved reliably in this pass and no stable first-party documentation for package rates, custody, asset reuse, redemption, source of yield or operator identity was found. A claimed relationship to Nodepay is likewise unverified and must not be canonicalized. Resolve legal operator/jurisdiction, first-party Terms and Risk Disclosure, deposit/custody/asset-use treatment, package lock/redemption rules, reward calculation, withdrawal rights, launch chronology, source-of-yield claims and any campaign liabilities before add_now. Do not confuse this candidate with Orca's Solana AMM/xORCA staking product and do not convert advertised daily rates or campaign credits into verified realized return or principal repayment. | 2026-12-24 review: A public SEC filing for Orca Node Ltd was identified. Its relationship to iOrca / OC Agent remains unverified; the filing is not proof of service operation, custody, authorization or customer outcome. Do not conflate with Solana Orca or Kujira ORCA. Keep needs_research.",
     "first_seen_at": "2026-08-12",
-    "last_reviewed_at": "2026-08-13"
+    "last_reviewed_at": "2026-12-24"
+  },
+  {
+    "candidate_id": "cya_candidate_000149",
+    "canonical_name": "BASIS",
+    "aliases": [
+      "BASIS Digital Infrastructure"
+    ],
+    "domain": "basis.pro",
+    "country_or_origin": null,
+    "platform_type_guess": "crypto_yield_product_unverified",
+    "status_guess": "unknown",
+    "major_event": "On 2026-12-24 basis.pro returned an HTTP 200 Namecheap auction/parking page; the ordinary service site was not present in that observation.",
+    "primary_sources": [
+      "https://basis.pro/",
+      "https://rdap.identitydigital.services/rdap/domain/basis.pro",
+      "https://dns.google/resolve?name=basis.pro&type=NS",
+      "https://api.gleif.org/api/v1/lei-records/254900IX2F2KCWNSSS64",
+      "https://lei.bloomberg.com/leis/view/254900IX2F2KCWNSSS64",
+      "https://coinpost.jp/?p=708573&post_type=pressrelease",
+      "https://crypto-times.jp/press-basis-pro-xdc-network/",
+      "https://chainwire.org/2026/11/27/basis-opens-first-round-applications-for-card-offering-cashback-in-the-asset-spent/"
+    ],
+    "secondary_sources": [],
+    "duplicate_check": {
+      "checked_at": "2026-12-24",
+      "matched_platform_ids": [],
+      "notes": "No exact identity/name/domain match in canonical platform records or existing candidate files at base 103869a4; identity and scope need review before any promotion."
+    },
+    "decision": "needs_research",
+    "notes": "RDAP reports registration 2025-09-09, expiry 2029-09-09 and change 2026-12-21; DNS points to ns1/2.lander.d.parity.domains. The GLEIF/Bloomberg LEI record is ACTIVE/ISSUED; registration status is not proof of operation or solvency. First-party releases syndicated on trade sites are issuer claims; the 2026-11-27 card announcement describes first-round applications, not actual issuance or current availability. Identity, yield product terms, customer-asset treatment, material service status and outcome need verification. The parked page does not establish a shutdown, bankruptcy, fraud, complete inability to withdraw, or customer loss. This is a staging candidate only.",
+    "first_seen_at": "2026-12-24",
+    "last_reviewed_at": "2026-12-24"
+  },
+  {
+    "candidate_id": "cya_candidate_000150",
+    "canonical_name": "XDAO (watchlist identity unresolved)",
+    "aliases": [
+      "AEGIS X",
+      "AGX"
+    ],
+    "domain": "x-dao.io",
+    "country_or_origin": null,
+    "platform_type_guess": "yield_product_unverified",
+    "status_guess": "unknown",
+    "major_event": "A brand relationship with AEGIS X/AGX is suggested by the project's Medium post; successor and operating identity remain unverified.",
+    "primary_sources": [
+      "https://medium.com/%40AegisX__/aegis-x-as-web3-shifts-from-traffic-competition-to-value-connection-the-usd1-ecosystem-is-e089cb7d8a7e"
+    ],
+    "secondary_sources": [],
+    "duplicate_check": {
+      "checked_at": "2026-12-24",
+      "matched_platform_ids": [],
+      "notes": "No exact identity/name/domain match in canonical platform records or existing candidate files at base 103869a4; identity and scope need review before any promotion."
+    },
+    "decision": "needs_research",
+    "notes": "x-dao.io identification is provisional; do not merge with the unrelated xdao.app. Brand statements are not proof of corporate succession, product contractual continuity, or asset transfer. Resolve identity, actual yield mechanics and material events/customer outcomes before any canonical addition.",
+    "first_seen_at": "2026-12-24",
+    "last_reviewed_at": "2026-12-24"
+  },
+  {
+    "candidate_id": "cya_candidate_000151",
+    "canonical_name": "DeAgentAI",
+    "aliases": [
+      "DeAgent",
+      "AIA",
+      "DAM Miner"
+    ],
+    "domain": "deagent.ai",
+    "country_or_origin": null,
+    "platform_type_guess": "token_staking_yield_unverified",
+    "status_guess": "unknown",
+    "major_event": "DAM Miner staking and Phase 2 ended; the 2026-05-15 notice concerned the related DAM service, not established as a whole-project closure.",
+    "primary_sources": [
+      "https://dam.deagent.ai/",
+      "https://stake.deagent.ai/",
+      "https://deagent.ai/micar-whitepaper.pdf#page=20"
+    ],
+    "secondary_sources": [],
+    "duplicate_check": {
+      "checked_at": "2026-12-24",
+      "matched_platform_ids": [],
+      "notes": "No exact identity/name/domain match in canonical platform records or existing candidate files at base 103869a4; identity and scope need review before any promotion."
+    },
+    "decision": "needs_research",
+    "notes": "Project material claims USDC-to-AIA 12-month lock mechanics. Actual payouts and applicable terms remain unverified. Distinguish staking-product milestones from overall operating status; establish user-asset handling, product scope and historically significant outcome before promoting.",
+    "first_seen_at": "2026-12-24",
+    "last_reviewed_at": "2026-12-24"
+  },
+  {
+    "candidate_id": "cya_candidate_000152",
+    "canonical_name": "CaryPact",
+    "aliases": [
+      "Carypact"
+    ],
+    "domain": null,
+    "country_or_origin": null,
+    "platform_type_guess": "node_pool_rewards_unverified",
+    "status_guess": "unknown",
+    "major_event": "A technical audit report describes a USDT VIP node pool/reward design and mutable management privileges.",
+    "primary_sources": [
+      "https://aegis.binenet.com/reports/CaryPact_Solidity_Smart_Contract_Audit_Report_V1.0.pdf"
+    ],
+    "secondary_sources": [],
+    "duplicate_check": {
+      "checked_at": "2026-12-24",
+      "matched_platform_ids": [],
+      "notes": "No exact identity/name/domain match in canonical platform records or existing candidate files at base 103869a4; identity and scope need review before any promotion."
+    },
+    "decision": "needs_research",
+    "notes": "The audit is technical evidence from its author, not proof of current operation, actual deposits or withdrawals, legal identity, customer outcome or realized return. Determine contract/product identity, custody and scope fit before promotion.",
+    "first_seen_at": "2026-12-24",
+    "last_reviewed_at": "2026-12-24"
   }
 ]
